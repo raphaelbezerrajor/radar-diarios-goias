@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Pauteiro",
   "purpose": "Conferencia diaria de diarios municipais e fila de leitura ato a ato",
-  "generated_at": "2026-11-30T09:30:28.539Z",
+  "generated_at": "2026-11-30T20:30:44.592Z",
   "timezone": "America/Sao_Paulo",
   "range": {
     "from": "2026-06-01",
@@ -25,10 +25,10 @@
     "sources": 5,
     "sources_ok": 5,
     "municipalities": 7,
-    "editions": 630,
-    "downloaded": 628,
+    "editions": 631,
+    "downloaded": 629,
     "failed_downloads": 2,
-    "extraction_pending": 630
+    "extraction_pending": 631
   },
   "daily_check_windows": [
     {
@@ -3168,20 +3168,39 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "agm:121716",
+          "source_edition_id": "121716",
+          "edition_number": "3754a",
+          "date": "2026-11-30",
+          "published_at": null,
+          "publication_timestamp_kind": "official_upload_timestamp",
+          "extraordinary": true,
+          "official_url": "https://www.diariomunicipal.com.br/agm/",
+          "file_url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=3392&i=publicado_121716_2026-11-30_v1p1.pdf",
+          "local_path": "data/raw/municipal-diaries/agm/2026/11/2026-11-30-3754a.pdf",
+          "bytes": 276920,
+          "sha256": "c84d6824a23f1db3f34007723de1cab69cf59203cee4c733598af1ec10ece040",
+          "last_modified": null,
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-11-30T09:30:21.613Z",
+      "checked_at": "2026-11-30T20:30:38.682Z",
       "range_checked": {
         "from": "2026-11-23",
         "to": "2026-11-30"
       },
       "summary": {
-        "editions_total": 163,
-        "editions_in_checked_range": 8,
-        "downloaded": 161,
+        "editions_total": 164,
+        "editions_in_checked_range": 9,
+        "downloaded": 162,
         "failed_downloads": 2,
-        "extraction_pending": 163,
+        "extraction_pending": 164,
         "first_date": "2026-06-01",
         "last_date": "2026-11-30",
         "observed_upload_times": {
@@ -5526,7 +5545,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-11-30T09:30:22.838Z",
+      "checked_at": "2026-11-30T20:30:39.862Z",
       "range_checked": {
         "from": "2026-11-23",
         "to": "2026-11-30"
@@ -7806,7 +7825,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-11-30T09:30:23.562Z",
+      "checked_at": "2026-11-30T20:30:40.520Z",
       "range_checked": {
         "from": "2026-11-23",
         "to": "2026-11-30"
@@ -9997,7 +10016,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-11-30T09:30:26.713Z",
+      "checked_at": "2026-11-30T20:30:43.638Z",
       "range_checked": {
         "from": "2026-11-23",
         "to": "2026-11-30"
@@ -12248,7 +12267,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-11-30T09:30:27.169Z",
+      "checked_at": "2026-11-30T20:30:44.134Z",
       "range_checked": {
         "from": "2026-11-23",
         "to": "2026-11-30"
