@@ -2,14 +2,14 @@
   "schema_version": 1,
   "project": "Pauteiro",
   "purpose": "Conferencia diaria de diarios municipais e fila de leitura ato a ato",
-  "generated_at": "2026-11-30T22:30:38.620Z",
+  "generated_at": "2026-12-01T10:06:50.136Z",
   "timezone": "America/Sao_Paulo",
   "range": {
     "from": "2026-06-01",
-    "to": "2026-11-30",
+    "to": "2026-12-01",
     "last_checked": {
-      "from": "2026-11-23",
-      "to": "2026-11-30"
+      "from": "2026-11-24",
+      "to": "2026-12-01"
     }
   },
   "monitored_municipalities": [
@@ -25,10 +25,10 @@
     "sources": 5,
     "sources_ok": 5,
     "municipalities": 7,
-    "editions": 633,
-    "downloaded": 631,
+    "editions": 636,
+    "downloaded": 634,
     "failed_downloads": 2,
-    "extraction_pending": 633
+    "extraction_pending": 636
   },
   "daily_check_windows": [
     {
@@ -3187,22 +3187,41 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "agm:114680",
+          "source_edition_id": "114680",
+          "edition_number": "3755",
+          "date": "2026-12-01",
+          "published_at": null,
+          "publication_timestamp_kind": "official_upload_timestamp",
+          "extraordinary": false,
+          "official_url": "https://www.diariomunicipal.com.br/agm/",
+          "file_url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=3392&i=publicado_114680_2026-11-30_v1p1.pdf",
+          "local_path": "data/raw/municipal-diaries/agm/2026/12/2026-12-01-3755.pdf",
+          "bytes": 854966,
+          "sha256": "1cb452117b667338c93a55d8cd8334b9e9eb300a56595447ecc4881ba84816e4",
+          "last_modified": null,
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-11-30T22:30:32.417Z",
+      "checked_at": "2026-12-01T10:06:45.114Z",
       "range_checked": {
-        "from": "2026-11-23",
-        "to": "2026-11-30"
+        "from": "2026-11-24",
+        "to": "2026-12-01"
       },
       "summary": {
-        "editions_total": 164,
-        "editions_in_checked_range": 9,
-        "downloaded": 162,
+        "editions_total": 165,
+        "editions_in_checked_range": 8,
+        "downloaded": 163,
         "failed_downloads": 2,
-        "extraction_pending": 164,
+        "extraction_pending": 165,
         "first_date": "2026-06-01",
-        "last_date": "2026-11-30",
+        "last_date": "2026-12-01",
         "observed_upload_times": {
           "all": {
             "observations": 95,
@@ -5542,31 +5561,50 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "anapolis:26104",
+          "source_edition_id": "26104",
+          "edition_number": "4.080/2026",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30 21:11:55",
+          "publication_timestamp_kind": "official_file_created_timestamp",
+          "extraordinary": false,
+          "official_url": "https://dom.anapolis.go.gov.br/diarios/lista/26104",
+          "file_url": "https://diariooficial.s3.us-east-2.amazonaws.com/cliente/pf_anapolis/27457/dIzGeL6pJz1kVKC886KGHpcTKOz0VvPhgBrdsNsd.pdf",
+          "local_path": "data/raw/municipal-diaries/anapolis/2026/11/2026-11-30-4.080-2026.pdf",
+          "bytes": 648530,
+          "sha256": "82d21e29d0559eff27a2cb6d3c0eb3fdfda1765dbce329c14a9ae12eb9c3b0b4",
+          "last_modified": "Tue, 01 Dec 2026 00:11:57 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-11-30T22:30:33.711Z",
+      "checked_at": "2026-12-01T10:06:46.327Z",
       "range_checked": {
-        "from": "2026-11-23",
-        "to": "2026-11-30"
+        "from": "2026-11-24",
+        "to": "2026-12-01"
       },
       "summary": {
-        "editions_total": 121,
+        "editions_total": 122,
         "editions_in_checked_range": 5,
-        "downloaded": 121,
+        "downloaded": 122,
         "failed_downloads": 0,
-        "extraction_pending": 121,
+        "extraction_pending": 122,
         "first_date": "2026-06-01",
-        "last_date": "2026-11-27",
+        "last_date": "2026-11-30",
         "observed_upload_times": {
           "all": {
-            "observations": 121,
+            "observations": 122,
             "earliest": "01:41",
             "median": "21:13",
             "latest": "23:57"
           },
           "ordinary": {
-            "observations": 121,
+            "observations": 122,
             "earliest": "01:41",
             "median": "21:13",
             "latest": "23:57"
@@ -5574,9 +5612,9 @@
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 81,
+          "observations": 82,
           "earliest": "01:41",
-          "median": "21:00",
+          "median": "21:01",
           "latest": "23:31"
         }
       }
@@ -7844,14 +7882,14 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-11-30T22:30:34.483Z",
+      "checked_at": "2026-12-01T10:06:47.038Z",
       "range_checked": {
-        "from": "2026-11-23",
-        "to": "2026-11-30"
+        "from": "2026-11-24",
+        "to": "2026-12-01"
       },
       "summary": {
         "editions_total": 118,
-        "editions_in_checked_range": 6,
+        "editions_in_checked_range": 5,
         "downloaded": 118,
         "failed_downloads": 0,
         "extraction_pending": 118,
@@ -10054,14 +10092,14 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-11-30T22:30:37.541Z",
+      "checked_at": "2026-12-01T10:06:48.180Z",
       "range_checked": {
-        "from": "2026-11-23",
-        "to": "2026-11-30"
+        "from": "2026-11-24",
+        "to": "2026-12-01"
       },
       "summary": {
         "editions_total": 114,
-        "editions_in_checked_range": 6,
+        "editions_in_checked_range": 5,
         "downloaded": 114,
         "failed_downloads": 0,
         "extraction_pending": 114,
@@ -12302,29 +12340,48 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "senador-canedo:2aqoxd0541",
+          "source_edition_id": "2aqoxd0541",
+          "edition_number": "2aqoxd0541",
+          "date": "2026-12-01",
+          "published_at": "2026-12-01T06:00:00.304Z",
+          "publication_timestamp_kind": "calendar_timestamp_not_upload_time",
+          "extraordinary": false,
+          "official_url": "https://diario.senadorcanedo.go.gov.br/diario/2aqoxd0541",
+          "file_url": "https://diario.senadorcanedo.go.gov.br/api/diarios/di%C3%A1rio?d=01-12-2026",
+          "local_path": "data/raw/municipal-diaries/senador-canedo/2026/12/2026-12-01-2aqoxd0541.pdf",
+          "bytes": 390118,
+          "sha256": "43b4de0f51f82d32b9b5f70d8a8f3172f9ce21124e4e5b06519bd92cc1f1f342",
+          "last_modified": "Tue, 01 Dec 2026 06:00:02 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-11-30T22:30:37.992Z",
+      "checked_at": "2026-12-01T10:06:48.622Z",
       "range_checked": {
-        "from": "2026-11-23",
-        "to": "2026-11-30"
+        "from": "2026-11-24",
+        "to": "2026-12-01"
       },
       "summary": {
-        "editions_total": 116,
+        "editions_total": 117,
         "editions_in_checked_range": 6,
-        "downloaded": 116,
+        "downloaded": 117,
         "failed_downloads": 0,
-        "extraction_pending": 116,
+        "extraction_pending": 117,
         "first_date": "2026-06-01",
-        "last_date": "2026-11-30",
+        "last_date": "2026-12-01",
         "observed_upload_times": {
           "all": null,
           "ordinary": null,
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 20,
+          "observations": 21,
           "earliest": "03:00",
           "median": "03:00",
           "latest": "03:00"

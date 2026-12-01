@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T22:30:13.504Z",
+  "generated_at": "2026-12-01T10:06:28.322Z",
   "range": {
-    "from": "2026-11-23",
-    "to": "2026-11-30"
+    "from": "2026-11-24",
+    "to": "2026-12-01"
   },
   "summary": {
     "sources": 1,
     "sources_ok": 1,
-    "editions": 14,
-    "downloaded": 14,
+    "editions": 15,
+    "downloaded": 15,
     "failed_downloads": 0
   },
   "sources": [
@@ -18,7 +18,7 @@
       "name": "Diário Oficial de Contas do TCM-GO",
       "official_url": "https://www.tcmgo.tc.br/doc/index.jsf",
       "collection_method": "calendario_oficial_jsf_e_original_preservado",
-      "checked_at": "2026-11-30T22:30:13.504Z",
+      "checked_at": "2026-12-01T10:06:28.322Z",
       "status": "checked",
       "source_warning": null,
       "editions": [
@@ -298,6 +298,26 @@
           "signature_verified": false,
           "bytes": 1961850,
           "sha256": "c5d1c02a594b82dca2b12843f5708b91e2f699be57ea926f9fd26d1056990787",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "error": null
+        },
+        {
+          "id": "tcmgo:2813",
+          "source_edition_id": "2813",
+          "edition_number": "2813",
+          "date": "2026-12-01",
+          "document_index": 0,
+          "official_url": "https://www.tcmgo.tc.br/doc/index.jsf",
+          "file_url": "https://www.tcmgo.tc.br/doc/index.jsf",
+          "local_path": "data/raw/tcmgo/diario/2026/12/tcmgo-doc-2813-2026-12-01.pdf",
+          "extraction_status": "pending",
+          "signed_path": "data/raw/tcmgo/diario/2026/12/tcmgo-doc-2813-2026-12-01.p7s",
+          "signed_sha256": "6fd22024ef2385f10a8b95f51eb333c6039e897ffc5992a7d8d1a39f7a60ad37",
+          "signed_bytes": 1325555,
+          "signature_verified": false,
+          "bytes": 1317636,
+          "sha256": "99fc39addea600bb720d508fbd7b44049bc8fc4df1f3ef6dfa616bcfac54e8ff",
           "download_status": "download_success",
           "validation_status": "valid_pdf",
           "error": null

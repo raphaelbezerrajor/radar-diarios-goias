@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T22:30:09.080Z",
+  "generated_at": "2026-12-01T10:06:24.342Z",
   "timezone": "America/Sao_Paulo",
   "range": {
-    "from": "2026-11-23",
-    "to": "2026-11-30"
+    "from": "2026-11-24",
+    "to": "2026-12-01"
   },
   "summary": {
     "sources": 2,
-    "editions": 233,
-    "current_editions": 17,
-    "valid_pdfs": 233,
+    "editions": 234,
+    "current_editions": 15,
+    "valid_pdfs": 234,
     "failed_downloads": 0
   },
   "sources": [
@@ -19,13 +19,13 @@
       "name": "Diario Oficial do Estado de Goias",
       "official_url": "https://diariooficial.abc.go.gov.br/",
       "collection_method": "api_publica_oficial_e_pdf_certificado",
-      "generated_at": "2026-11-30T22:30:08.846Z",
+      "generated_at": "2026-12-01T10:06:24.057Z",
       "range": {
         "from": "2026-08-04",
-        "to": "2026-11-30",
+        "to": "2026-12-01",
         "last_checked": {
-          "from": "2026-11-23",
-          "to": "2026-11-30"
+          "from": "2026-11-24",
+          "to": "2026-12-01"
         }
       },
       "source_warning": null,
@@ -2646,6 +2646,23 @@
           "download_status": "download_success",
           "validation_status": "valid_pdf",
           "error": null
+        },
+        {
+          "id": "doego:7464",
+          "source_edition_id": "7464",
+          "edition_number": "24915",
+          "date": "2026-11-30",
+          "supplement": true,
+          "pages": 8,
+          "official_url": "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7464/",
+          "file_url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/7464",
+          "local_path": "data/raw/doego/2026/11/doego-2026-11-30-edicao-7464-suplemento.pdf",
+          "bytes": 1081315,
+          "sha256": "e247afe177080bc164ab1842b8ea44708c31a8236c43d6b6eb28aa92c3e8f762",
+          "last_modified": "Tue, 1 Dec 2026 02:11:29 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "error": null
         }
       ]
     },
@@ -2654,13 +2671,13 @@
       "name": "Diario Eletronico de Contas do TCE-GO",
       "official_url": "https://dec.tce.go.gov.br/",
       "collection_method": "calendario_publico_oficial_e_pdf",
-      "generated_at": "2026-11-30T22:30:09.080Z",
+      "generated_at": "2026-12-01T10:06:24.342Z",
       "range": {
         "from": "2026-08-04",
-        "to": "2026-11-30",
+        "to": "2026-12-01",
         "last_checked": {
-          "from": "2026-11-23",
-          "to": "2026-11-30"
+          "from": "2026-11-24",
+          "to": "2026-12-01"
         }
       },
       "source_warning": null,
