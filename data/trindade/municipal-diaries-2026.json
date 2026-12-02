@@ -2,14 +2,14 @@
   "schema_version": 1,
   "project": "Pauteiro",
   "purpose": "Conferencia diaria de diarios municipais e fila de leitura ato a ato",
-  "generated_at": "2026-12-01T10:06:50.136Z",
+  "generated_at": "2026-12-02T10:32:11.371Z",
   "timezone": "America/Sao_Paulo",
   "range": {
     "from": "2026-06-01",
-    "to": "2026-12-01",
+    "to": "2026-12-02",
     "last_checked": {
-      "from": "2026-11-24",
-      "to": "2026-12-01"
+      "from": "2026-11-25",
+      "to": "2026-12-02"
     }
   },
   "monitored_municipalities": [
@@ -25,10 +25,10 @@
     "sources": 5,
     "sources_ok": 5,
     "municipalities": 7,
-    "editions": 636,
-    "downloaded": 634,
+    "editions": 642,
+    "downloaded": 640,
     "failed_downloads": 2,
-    "extraction_pending": 636
+    "extraction_pending": 642
   },
   "daily_check_windows": [
     {
@@ -3206,22 +3206,60 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "agm:121727",
+          "source_edition_id": "121727",
+          "edition_number": "3755a",
+          "date": "2026-12-01",
+          "published_at": null,
+          "publication_timestamp_kind": "official_upload_timestamp",
+          "extraordinary": true,
+          "official_url": "https://www.diariomunicipal.com.br/agm/",
+          "file_url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=3392&i=publicado_121727_2026-12-01_v1p1.pdf",
+          "local_path": "data/raw/municipal-diaries/agm/2026/12/2026-12-01-3755a.pdf",
+          "bytes": 277478,
+          "sha256": "deef3c6b1f4a3b7063ab6ac1e27f01ae72e40b3decddfa3a8901825be0373087",
+          "last_modified": null,
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
+        },
+        {
+          "id": "agm:114681",
+          "source_edition_id": "114681",
+          "edition_number": "3756",
+          "date": "2026-12-02",
+          "published_at": null,
+          "publication_timestamp_kind": "official_upload_timestamp",
+          "extraordinary": false,
+          "official_url": "https://www.diariomunicipal.com.br/agm/",
+          "file_url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=3392&i=publicado_114681_2026-12-01_v1p1.pdf",
+          "local_path": "data/raw/municipal-diaries/agm/2026/12/2026-12-02-3756.pdf",
+          "bytes": 1332893,
+          "sha256": "5c6dc0a7fcf6f2a5b6121eb61c64531109148b18f3dde9c504e11ee87148fd73",
+          "last_modified": null,
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-01T10:06:45.114Z",
+      "checked_at": "2026-12-02T10:32:06.084Z",
       "range_checked": {
-        "from": "2026-11-24",
-        "to": "2026-12-01"
+        "from": "2026-11-25",
+        "to": "2026-12-02"
       },
       "summary": {
-        "editions_total": 165,
+        "editions_total": 167,
         "editions_in_checked_range": 8,
-        "downloaded": 163,
+        "downloaded": 165,
         "failed_downloads": 2,
-        "extraction_pending": 165,
+        "extraction_pending": 167,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-01",
+        "last_date": "2026-12-02",
         "observed_upload_times": {
           "all": {
             "observations": 95,
@@ -5580,41 +5618,60 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "anapolis:26170",
+          "source_edition_id": "26170",
+          "edition_number": "4.081/2026",
+          "date": "2026-12-01",
+          "published_at": "2026-12-01 20:25:00",
+          "publication_timestamp_kind": "official_file_created_timestamp",
+          "extraordinary": false,
+          "official_url": "https://dom.anapolis.go.gov.br/diarios/lista/26170",
+          "file_url": "https://diariooficial.s3.us-east-2.amazonaws.com/cliente/pf_anapolis/27490/4D2ZMieXrKGy73MEZAxbNGBZPotxpxJZEk7FcVEJ.pdf",
+          "local_path": "data/raw/municipal-diaries/anapolis/2026/12/2026-12-01-4.081-2026.pdf",
+          "bytes": 568754,
+          "sha256": "a3a2e8da848b25911190688c2f93b36889aaa89611c486b55e0904ae2e4fc36b",
+          "last_modified": "Tue, 01 Dec 2026 23:25:12 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-01T10:06:46.327Z",
+      "checked_at": "2026-12-02T10:32:07.299Z",
       "range_checked": {
-        "from": "2026-11-24",
-        "to": "2026-12-01"
+        "from": "2026-11-25",
+        "to": "2026-12-02"
       },
       "summary": {
-        "editions_total": 122,
+        "editions_total": 123,
         "editions_in_checked_range": 5,
-        "downloaded": 122,
+        "downloaded": 123,
         "failed_downloads": 0,
-        "extraction_pending": 122,
+        "extraction_pending": 123,
         "first_date": "2026-06-01",
-        "last_date": "2026-11-30",
+        "last_date": "2026-12-01",
         "observed_upload_times": {
           "all": {
-            "observations": 122,
+            "observations": 123,
             "earliest": "01:41",
-            "median": "21:13",
+            "median": "21:12",
             "latest": "23:57"
           },
           "ordinary": {
-            "observations": 122,
+            "observations": 123,
             "earliest": "01:41",
-            "median": "21:13",
+            "median": "21:12",
             "latest": "23:57"
           },
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 82,
+          "observations": 83,
           "earliest": "01:41",
-          "median": "21:01",
+          "median": "21:00",
           "latest": "23:31"
         }
       }
@@ -7879,22 +7936,41 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "aparecida:3098",
+          "source_edition_id": "3098",
+          "edition_number": "2986",
+          "date": "2026-12-01",
+          "published_at": null,
+          "publication_timestamp_kind": "date_only",
+          "extraordinary": false,
+          "official_url": "https://doe.aparecida.go.gov.br/",
+          "file_url": "https://webio.aparecida.go.gov.br/diariooficial/download/2986",
+          "local_path": "data/raw/municipal-diaries/aparecida/2026/12/2026-12-01-2986.pdf",
+          "bytes": 971828,
+          "sha256": "5e0249cb398c62d7269ee1cf7d125c251abd4a5cb4076603ce2f9a43c5d39189",
+          "last_modified": null,
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-01T10:06:47.038Z",
+      "checked_at": "2026-12-02T10:32:08.124Z",
       "range_checked": {
-        "from": "2026-11-24",
-        "to": "2026-12-01"
+        "from": "2026-11-25",
+        "to": "2026-12-02"
       },
       "summary": {
-        "editions_total": 118,
+        "editions_total": 119,
         "editions_in_checked_range": 5,
-        "downloaded": 118,
+        "downloaded": 119,
         "failed_downloads": 0,
-        "extraction_pending": 118,
+        "extraction_pending": 119,
         "first_date": "2026-06-01",
-        "last_date": "2026-11-30",
+        "last_date": "2026-12-01",
         "observed_upload_times": {
           "all": null,
           "ordinary": null,
@@ -10089,29 +10165,48 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "goiania:do_20261201_000008914.pdf",
+          "source_edition_id": "do_20261201_000008914.pdf",
+          "edition_number": "8914",
+          "date": "2026-12-01",
+          "published_at": null,
+          "publication_timestamp_kind": "file_last_modified_only",
+          "extraordinary": false,
+          "official_url": "https://www.goiania.go.gov.br/shtml/portal/casacivil/lista_diarios.asp?ano=2026",
+          "file_url": "https://www.goiania.go.gov.br/Download/legislacao/diariooficial/2026/do_20261201_000008914.pdf",
+          "local_path": "data/raw/municipal-diaries/goiania/2026/12/2026-12-01-8914.pdf",
+          "bytes": 9184935,
+          "sha256": "571b8656ad4d7286a5f896e70f9635529e4c4ce8f81e2d7f3855edf730fe7750",
+          "last_modified": "Tue, 01 Dec 2026 21:37:21 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-01T10:06:48.180Z",
+      "checked_at": "2026-12-02T10:32:09.354Z",
       "range_checked": {
-        "from": "2026-11-24",
-        "to": "2026-12-01"
+        "from": "2026-11-25",
+        "to": "2026-12-02"
       },
       "summary": {
-        "editions_total": 114,
+        "editions_total": 115,
         "editions_in_checked_range": 5,
-        "downloaded": 114,
+        "downloaded": 115,
         "failed_downloads": 0,
-        "extraction_pending": 114,
+        "extraction_pending": 115,
         "first_date": "2026-06-01",
-        "last_date": "2026-11-30",
+        "last_date": "2026-12-01",
         "observed_upload_times": {
           "all": null,
           "ordinary": null,
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 114,
+          "observations": 115,
           "earliest": "11:39",
           "median": "18:03",
           "latest": "21:20"
@@ -12359,29 +12454,48 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "senador-canedo:0ggbye4542",
+          "source_edition_id": "0ggbye4542",
+          "edition_number": "0ggbye4542",
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T06:00:00.160Z",
+          "publication_timestamp_kind": "calendar_timestamp_not_upload_time",
+          "extraordinary": false,
+          "official_url": "https://diario.senadorcanedo.go.gov.br/diario/0ggbye4542",
+          "file_url": "https://diario.senadorcanedo.go.gov.br/api/diarios/di%C3%A1rio?d=02-12-2026",
+          "local_path": "data/raw/municipal-diaries/senador-canedo/2026/12/2026-12-02-0ggbye4542.pdf",
+          "bytes": 427748,
+          "sha256": "0837a53e347a9d957d61bc738819b403a6f474a471ea03024ec8f57915290450",
+          "last_modified": "Wed, 02 Dec 2026 06:00:01 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-01T10:06:48.622Z",
+      "checked_at": "2026-12-02T10:32:09.814Z",
       "range_checked": {
-        "from": "2026-11-24",
-        "to": "2026-12-01"
+        "from": "2026-11-25",
+        "to": "2026-12-02"
       },
       "summary": {
-        "editions_total": 117,
+        "editions_total": 118,
         "editions_in_checked_range": 6,
-        "downloaded": 117,
+        "downloaded": 118,
         "failed_downloads": 0,
-        "extraction_pending": 117,
+        "extraction_pending": 118,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-01",
+        "last_date": "2026-12-02",
         "observed_upload_times": {
           "all": null,
           "ordinary": null,
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 21,
+          "observations": 22,
           "earliest": "03:00",
           "median": "03:00",
           "latest": "03:00"
