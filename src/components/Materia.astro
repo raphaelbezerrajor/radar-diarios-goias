@@ -1,4 +1,5 @@
 ---
+import { sourceLinks } from '../lib/editorial/source-links.mjs';
 import { sections } from '../lib/editorial/distribution.mjs';
 import { pauteiroAuthor } from '../lib/editorial/seo.mjs';
 import { formatCurrency, formatDate, withBase } from '../lib/format.js';
@@ -27,7 +28,7 @@ const supporting = (record.supportingSources || []).filter(source => source.url 
   </header>
   <div class="coluna">
     <div class:list={['texto', { capitular: dropCap }]}>
-      {paragraphs.map(paragraph => <p>{paragraph}</p>)}
+      {paragraphs.map(paragraph => <p>{sourceLinks(paragraph).map(part => part.url ? <a href={part.url} target="_blank" rel="noreferrer">{part.text}</a> : part.text)}</p>)}
     </div>
     {record.processTimeline?.length > 0 && <section class="cronologia">
       <h2>Como o processo avançou</h2>
