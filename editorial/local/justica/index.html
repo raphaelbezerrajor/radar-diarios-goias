@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Justiça · Redação do Pauteiro</title>
+  <link rel="stylesheet" href="/redacao/style.css">
+  <link rel="stylesheet" href="/redacao/justica/caderno.css">
+  <script type="module" src="/redacao/justica/caderno.js"></script>
+</head>
+<body>
+  <header class="masthead"><div class="topline"><div class="wrap">Redação privada</div></div>
+    <div class="wrap masthead-inner"><a class="brand" href="/redacao/">Pauteiro<span>.</span></a><a href="/redacao/">Voltar ao plantão</a></div>
+  </header>
+  <main class="wrap">
+    <div class="heading"><div><h1>Caderno de Justiça</h1><p>Tribunal de Justiça de Goiás e Ministério Público de Goiás</p></div><button id="reload" type="button">Reler caderno</button></div>
+    <p id="status" role="status" aria-live="polite">Abrindo o caderno…</p>
+    <details class="diarios criterio">
+      <summary>Como escolher uma pauta de Justiça</summary>
+      <p>Comece por quem usa um serviço, exerce um direito ou depende de uma decisão pública. Um caso individual também pode revelar um problema coletivo. Para saber o alcance, procure outros relatos e os registros que permitam compará-los.</p>
+      <dl>
+        <dt>TJGO · O que a Justiça decidiu?</dt>
+        <dd>Leia o trecho em que o juízo diz o que deve acontecer. Quem pode exigir o quê, de quem e a partir de quando? Confira se houve recurso ou nova decisão e procure quem pode mostrar o que mudou na prática. Se for uma citação, a petição inicial ajuda a entender o que ainda está em disputa.</dd>
+        <dt>MPGO · Qual questão pública está em apuração?</dt>
+        <dd>Identifique o que motivou a atuação. Uma investigação traz perguntas a verificar. Uma recomendação permite cobrar a resposta do destinatário. Em um termo de ajustamento de conduta, procure a obrigação, o prazo e a prova de cumprimento. Em uma ação, separe o pedido do MP do que o juiz já decidiu.</dd>
+        <dt>Quando o próprio órgão administra um serviço</dt>
+        <dd>Em contratos, atas e atos de pessoal dos dois órgãos, siga o serviço e o dinheiro. Procure onde o atendimento acontece, quem depende dele e o que os registros mostram sobre a execução. Uma rotina interna pode ficar no acervo.</dd>
+      </dl>
+    </details>
+    <section class="diarios" aria-labelledby="diarios-title">
+      <div class="diarios-head"><h2 id="diarios-title">Diários para triagem</h2>
+        <button type="button" id="find-editions">Buscar novas edições</button></div>
+      <p id="justice-schedule" hidden></p>
+      <p id="justice-last-run" hidden></p>
+      <details class="criterio" id="secoes-tjgo">
+        <summary>O que sai em cada seção do TJGO</summary>
+        <p>A seção indica de onde veio o ato. Uma decisão da Corregedoria sobre uma cidade do interior, por exemplo, aparece na Seção I.</p>
+        <dl>
+          <dt>Seção I · Tribunal (2º grau)</dt>
+          <dd>Atos judiciais e administrativos do Tribunal. Aqui saem decisões da Corregedoria, decretos da Presidência e regras que podem alcançar várias comarcas.</dd>
+          <dt>Seção II · Goiânia (1º grau)</dt>
+          <dd>Atos da Diretoria do Foro e das varas da capital. Incluem escalas de plantão, editais que chamam as partes de um processo e avisos de leilão judicial.</dd>
+          <dt>Seção III · Comarcas do interior (1º grau)</dt>
+          <dd>Atos das varas das demais comarcas de Goiás. Um edital pode trazer tanto o pedido de uma ação civil pública quanto a sentença. A comarca indica onde o caso tramita e pode atender mais de um município.</dd>
+          <dt>Suplementos e partes</dt>
+          <dd>São volumes adicionais da seção indicada na capa. Podem trazer normas inteiras e seus anexos. Quando o suplemento é dividido, a numeração das partes indica a sequência dos arquivos.</dd>
+        </dl>
+        <p><a href="https://docs.tjgo.jus.br/institucional/gestaoestrategica/Carta%20de%20Servi%C3%A7os%20ao%20Cidad%C3%A3o.pdf#page=26" target="_blank" rel="noopener noreferrer">Divisão oficial das seções, p. 26</a> · <a href="https://comunica.pje.jus.br/" target="_blank" rel="noopener noreferrer">Pesquisar intimações pelo número do processo no Diário de Justiça Eletrônico Nacional</a></p>
+      </details>
+      <details class="criterio" id="secoes-mpgo">
+        <summary>O que sai em cada parte do Diário do MPGO</summary>
+        <p>O Diário Oficial Eletrônico do Ministério Público de Goiás reúne os atos por órgão ou por assunto. A ordem muda de uma edição para outra. Em “Partes desta edição”, o nome de cada parte abre o PDF na página em que ela começa.</p>
+        <dl>
+          <dt>Procuradoria-Geral de Justiça</dt>
+          <dd>Atos da chefia do MP, como designações e aprovação de escalas de plantão que atendem à população.</dd>
+          <dt>Subprocuradoria-Geral de Justiça para Assuntos Administrativos</dt>
+          <dd>Gestão de pessoal e das unidades. Aqui saem nomeações, substituições e designações para funções.</dd>
+          <dt>Colégio de Procuradores de Justiça</dt>
+          <dd>Pautas de sessões e deliberações do Colégio e de seu Órgão Especial. A pauta informa o que será discutido. A ata ou a resolução registra o que foi decidido.</dd>
+          <dt>Promotorias de Justiça</dt>
+          <dd>Atuação dos promotores nas comarcas. Portarias, extratos e editais mostram o objeto de uma apuração, sua abertura, seu andamento ou seu arquivamento. Na edição 4.307, aparecem a marcação de consultas por WhatsApp em Goiânia e o transporte escolar em Corumbá de Goiás.</dd>
+          <dt>Licitações, Contratos e Convênios</dt>
+          <dd>Compras e serviços do próprio MP. Aqui entram licitações, atas de registro de preços, contratos, aditivos e notificações a fornecedores. A execução e o pagamento podem ser apurados em documentos próprios.</dd>
+          <dt>Conselho Superior do Ministério Público</dt>
+          <dd>Atas e decisões sobre procedimentos e carreira. Uma ata pode mostrar se o Conselho confirmou o arquivamento proposto por uma promotoria.</dd>
+          <dt>Corregedoria Geral do Ministério Público</dt>
+          <dd>Atos do órgão que fiscaliza a atuação dos membros do MP. A edição 4.305 traz a correção de um ato da própria Corregedoria.</dd>
+          <dt>Procuradorias de Justiça</dt>
+          <dd>Atos de procuradores e de unidades especializadas. Na edição 4.301, o núcleo que trata de casos envolvendo prefeitos comunicou uma decisão em procedimento de Mara Rosa.</dd>
+          <dt>Centro de Apoio Operacional</dt>
+          <dd>Programas e orientações que apoiam as promotorias. Um exemplo é a mudança do calendário do programa de recuperação de áreas de preservação em bacias de abastecimento público.</dd>
+          <dt>Concursos e Comissões</dt>
+          <dd>Editais, comunicados e resultados de seleções, remoções de servidores e eleições internas. O edital identifica quem pode participar.</dd>
+        </dl>
+        <p>Uma edição suplementar tem sumário próprio e pode trazer uma única parte. <a href="https://www.mpgo.mp.br/portal/domp" target="_blank" rel="noopener noreferrer">Arquivo oficial do MPGO</a> · <a href="https://www.mpgo.mp.br/portal/domp/edicao/4307" target="_blank" rel="noopener noreferrer">Edição 4.307</a> · <a href="https://www.mpgo.mp.br/portal/domp/edicao/4301" target="_blank" rel="noopener noreferrer">Edição 4.301</a></p>
+      </details>
+      <p id="editions-status" role="status" aria-live="polite"></p>
+      <div id="editions-result"></div>
+    </section>
+    <div class="desk">
+      <nav id="cases" aria-label="Fichas do caderno"></nav>
+      <article id="card" hidden>
+        <p class="meta" id="meta"></p><h2 id="title"></h2><p id="ref"></p>
+        <div class="source"><div id="links"></div><details><summary>Datas e integridade da fonte</summary><div id="evidence"></div></details></div>
+        <div class="exercise"><h3>Pergunta de apuração</h3><p id="question"></p></div>
+        <details id="reading"><summary>Conferir a leitura da redação</summary><dl id="analysis"></dl></details>
+        <form id="edit">
+          <h3>Minha ficha</h3>
+          <label for="decision">Minha decisão de pauta</label>
+          <select id="decision"><option value="">Em avaliação</option><option>Apurar</option><option>Acompanhar</option><option>Acervo</option></select>
+          <label for="note">Nota de apuração</label><textarea id="note" maxlength="8000" rows="3"></textarea>
+          <label for="evaluation">Minha avaliação</label><p class="hint" id="evaluation-guide">Que história você contaria, quem a vive e que prova faria você mudar de ideia?</p><textarea id="evaluation" aria-describedby="evaluation-guide" maxlength="8000" rows="2"></textarea>
+          <label for="correction">Correção da leitura</label><textarea id="correction" maxlength="8000" rows="2"></textarea>
+          <h3>Pedidos e atualizações</h3><ul id="history"></ul><p id="no-history">Nenhum andamento registrado.</p>
+          <label for="event-type">Adicionar ao histórico</label>
+          <select id="event-type"><option value="">Sem novo andamento</option><option>Pedido</option><option>Atualização</option><option>Resposta</option></select>
+          <div id="reply-row" hidden><label for="reply">Pedido a responder</label><select id="reply"></select></div>
+          <div id="event-row" hidden><label for="event-text" id="event-label">Registro</label><textarea id="event-text" maxlength="8000" rows="3"></textarea></div>
+          <p class="hint">Os pedidos ficam no caderno da equipe. O envio às fontes é feito pela redação.</p>
+          <div class="save"><button id="save" type="submit">Salvar ficha</button><span id="saved" role="status" aria-live="polite"></span></div>
+        </form>
+      </article>
+    </div>
+  </main>
+</body></html>

@@ -25,6 +25,7 @@ export function sectionFor(story) {
 export function distributionIssue(choice, stories, {draft = false} = {}) {
   if ((!draft || choice.sectionId) && !Object.hasOwn(sections, choice.sectionId)) return 'Escolha a editoria.';
   if ((!draft || choice.placement) && !['capa', 'editoria', 'relacionada'].includes(choice.placement)) return 'Escolha o destino da matéria.';
+  if (choice.coverPosition !== undefined && (choice.placement !== 'capa' || ![1,2].includes(choice.coverPosition))) return 'Escolha uma posição válida de capa.';
   if (choice.relatedTo || choice.placement === 'relacionada') {
     if (draft && !choice.relatedTo) return '';
     if (choice.relatedTo === choice.id || !stories.has(choice.relatedTo)) return 'Escolha outra matéria publicada para exibir a leitura relacionada.';
@@ -59,7 +60,12 @@ export function assignDistribution(records, choices, year) {
       if (story.placement === 'capa' && Number(story.year) === year) cover.push(story);
     }
   }
-  return {cover, desks};
+  const ordered = cover.slice();
+  const pins = choices.filter(choice => choice.coverPosition && cover.some(story=>story.id===choice.id)).sort((a,b)=>a.coverPosition-b.coverPosition);
+  if (new Set(pins.map(c=>c.coverPosition)).size !== pins.length) throw Error('Há duas matérias na mesma posição de capa.');
+  for (const pin of pins) ordered.splice(ordered.findIndex(s=>s.id===pin.id),1);
+  for (const pin of pins) ordered.splice(pin.coverPosition-1,0,stories.get(pin.id));
+  return {cover:ordered, desks};
 }
 
 // Os índices de acervo preservam todas as unidades. Listas gerais respeitam a escolha da redação.

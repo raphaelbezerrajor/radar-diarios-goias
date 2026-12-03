@@ -1,0 +1,33 @@
+.heading,.save{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.heading{margin:2rem 0 1rem;border-bottom:2px solid #264836;padding-bottom:1rem}
+h1,h2,h3,summary{font-family:Georgia,serif;color:#183928}
+h1{margin:0;font-size:clamp(2rem,6vw,3.2rem);line-height:1.07}
+.heading p{margin:.4rem 0}.desk{display:grid;grid-template-columns:minmax(14rem,.8fr) minmax(0,2fr);gap:1.3rem;align-items:start;margin:1.2rem 0 4rem}
+#cases,#card{background:#fffef8;border:1px solid #b5c1b3}
+#cases button{display:block;width:100%;text-align:left;border:0;border-radius:0;border-bottom:1px solid #ced7cc;background:#fffef8;color:#183928;padding:1rem}
+#cases [aria-current=true]{background:#e5eddf;box-shadow:inset 4px 0 #315640}
+#cases small{display:block;color:#415e4e;margin-bottom:.3rem}
+#card{padding:clamp(1rem,3.2vw,2.3rem);overflow-wrap:anywhere}
+h2{margin:.45rem 0;font-size:clamp(1.55rem,3.5vw,2.25rem);line-height:1.14}
+h3{margin:1.3rem 0 .5rem;font-size:1.35rem}
+.meta{margin:0;color:#4c6253;font-weight:600}
+.source,.exercise{padding:1rem;background:#f2f3e9;margin:1rem 0}.exercise{border-left:3px solid #957037}.exercise h3,.exercise p{margin:.25rem 0}
+#links{display:flex;flex-wrap:wrap;gap:.55rem 1rem}
+summary{cursor:pointer;font-weight:700}.source details{margin-top:.8rem}#reading{border-block:1px solid #c6cebf;padding:.85rem 0}
+dt{font-weight:700}dd{margin:.15rem 0 .85rem}
+#edit label{display:block;margin-top:.8rem}#edit select,#edit textarea{width:100%;max-width:100%}
+#edit h3{margin-top:1.6rem}#history{padding-left:1.15rem}#history li{margin:.6rem 0;white-space:pre-wrap}
+.save{justify-content:flex-start;flex-wrap:wrap}.source code{font-size:.82rem}.hint,#ref{color:#43584b}
+@media(max-width:760px){.desk{grid-template-columns:1fr}.heading{align-items:flex-start;flex-wrap:wrap}#cases button{padding:.65rem .9rem}}
+
+
+.diarios{background:#fffef8;border:1px solid #b5c1b3;padding:1rem clamp(1rem,2vw,1.6rem)}
+.criterio{margin-bottom:.8rem}.criterio dd{margin-top:.25rem;max-width:78ch}.criterio p{max-width:85ch}#evaluation-guide{margin:.3rem 0}
+.diarios-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.diarios-head h2{font-size:1.5rem}#editions-result{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.4rem}
+#editions-result section{border-top:2px solid #58705e}#editions-result h3{margin:.65rem 0}
+#editions-result p{margin:.35rem 0}#editions-result ul{padding-left:1.1rem}
+#editions-result li{margin:.4rem 0}#editions-result small{display:block;color:#43584b}
+#editions-result .pendencias{color:#813218}#editions-status:empty{margin:.6rem 0}
+
+#editions-result li details{font-size:.84rem;overflow-wrap:anywhere;margin:.2rem 0}#editions-result li summary{font:inherit}

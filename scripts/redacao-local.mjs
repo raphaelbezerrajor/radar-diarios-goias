@@ -1,3 +1,4 @@
+import { justiceNotebook } from "./justica-local.mjs";
 import { createServer } from "node:http";
 import { randomBytes, randomUUID, createHash } from "node:crypto";
 import { createReadStream } from "node:fs";
@@ -11,6 +12,7 @@ import { nextReportingBatch, reportingOrder } from "../src/lib/editorial/reporti
 import { validateEditorialBrief } from "../src/lib/editorial/curation.mjs";
 import { sections } from "../src/lib/editorial/distribution.mjs";
 import { isAlego } from "../src/lib/editorial/control-coverage.mjs";
+import { loadDesk, validateEvent, publicationGate } from "./plantao.mjs";
 import { readChoice, checkChoice, withChoice } from "./distribution-choice.mjs";
 
 const project = fileURLToPath(new URL("../", import.meta.url));
@@ -18,6 +20,7 @@ const workspace = path.resolve(project, "../..");
 const editorDir = path.join(project, "editorial", "local");
 const distDir = path.join(project, "dist");
 const privateEditorialDir = process.env.PAUTEIRO_PRIVATE_DIR || path.join(workspace, "private", "editorial");
+const eventsPath = path.join(privateEditorialDir, "plantao", "andamentos.json");
 const overridesPath = path.join(privateEditorialDir, "story-overrides.json");
 const reviewDir = path.join(privateEditorialDir, "triagens");
 const draftsPath = process.env.PAUTEIRO_REDACTION_DRAFTS || path.join(workspace, "work", "pauteiro-editorial-drafts.json");
@@ -48,6 +51,24 @@ async function atomicJson(file, value) {
   await fs.writeFile(temporary, `${JSON.stringify(value, null, 2)}\n`, "utf8");
   try { await fs.rename(temporary, file); }
   finally { await fs.rm(temporary, { force: true }); }
+}
+
+async function collectionSources(collection) {
+  const sources=[];
+  if (!collection.run) return sources;
+  for (const group of collection.groups || []) {
+    for (const summary of group.summaries || []) {
+      const manifest=await readJson(path.join(collection.run,group.name,'data','public',summary.file),{sources:[]});
+      for (const s of manifest.sources || []) {
+        const editions=(s.editions || []).filter(e=>e.sha256 && e.download_status==='download_success')
+          .sort((a,b)=>String(b.date).localeCompare(String(a.date)) || String(b.id).localeCompare(String(a.id),undefined,{numeric:true}));
+        const last=editions[0];
+        sources.push({id:s.id,name:s.name,date:last?.date,number:last?.edition_number,
+          pending:(group.historical_pending || []).filter(id=>id.startsWith(s.id+':'))});
+      }
+    }
+  }
+  return sources;
 }
 
 function sendJson(response, status, body) {
@@ -278,13 +299,54 @@ async function serveFile(response, root, relative) {
   }
 }
 
+const justice = justiceNotebook({ workspace, privateEditorialDir, readJson, atomicJson, sendJson, serveFile, readBody, origin, csrf });
+
 const server = createServer(async (request, response) => {
   let ownsWrite = false;
   try {
     if (request.headers.host !== `127.0.0.1:${port}`) return sendJson(response, 403, { error: "Acesso apenas pelo endereço local." });
     const url = new URL(request.url, origin);
+    if (request.method === "GET" && (url.pathname === "/api/justica" || url.pathname === "/api/justica/edicoes" || url.pathname.startsWith("/api/justica/fontes/"))) {
+      return await justice.get(request, response, url);
+    }
+    if (request.method === "POST" && url.pathname === "/api/justica/edicoes") {
+      return justice.findEditions(request, response);
+    }
+    if (request.method === "POST" && url.pathname === "/api/justica/ficha") {
+      if (writing || building) return sendJson(response, 409, { error: "Aguarde a gravação em andamento." });
+      writing = ownsWrite = true;
+      return await justice.save(request, response);
+    }
     if (request.method === "GET" && url.pathname === "/api/health") {
-      return sendJson(response, 200, { ok: true, editorialStorageVersion: 10, building: building || writing });
+      return sendJson(response, 200, { ok: true, editorialStorageVersion: 11, justiceNotebook: true, building: building || writing });
+    }
+    if (url.pathname === "/api/plantao" && request.method === "GET") {
+      const [desk, collection] = await Promise.all([
+        readJson(eventsPath, {}).then(events => loadDesk(privateEditorialDir, events)),
+        readJson(path.join(workspace, "work/coleta-automatica/ultimo-resultado.json"), {})
+      ]);
+      return sendJson(response, 200, {...desk, csrf, collection: {
+        at:collection.finished_at, status:collection.status, sources:await collectionSources(collection),
+        groups:(collection.groups || []).map(g=>({name:g.name,status:g.status,newPdfs:g.new_pdfs,pending:g.historical_pending || []}))
+      }});
+    }
+    if (url.pathname === "/api/plantao/andamento" && request.method === "POST") {
+      if (request.headers.origin !== origin || request.headers["x-pauteiro-csrf"] !== csrf) return sendJson(response,403,{error:"Sessão local inválida."});
+      if (writing) return sendJson(response,409,{error:"Aguarde a gravação em andamento."});
+      writing = ownsWrite = true;
+      const {key, brief, event} = await readBody(request);
+      const all = await readJson(eventsPath, {});
+      const desk = await loadDesk(privateEditorialDir, all);
+      const item = desk.cases.find(c=>c.key===key);
+      if (!item || item.brief!==brief) return sendJson(response,409,{error:"A ficha mudou. Atualize o plantão."});
+      try { validateEvent(event); } catch(e) { return sendJson(response,400,{error:e.message}); }
+      const saved = {...event,brief};
+      const existing = item.events.find(e=>e.id===event.id);
+      if (existing) return sendJson(response,JSON.stringify(existing)===JSON.stringify(saved)?200:409,{ok:true,message:"Identificador de andamento já registrado."});
+      if (event.type==="resposta" && !item.pending.some(e=>e.id===event.replyTo)) return sendJson(response,409,{error:"A demanda já recebeu resposta ou não existe."});
+      all[key] = [...(all[key] || []), saved];
+      await atomicJson(eventsPath, all);
+      return sendJson(response,200,{ok:true,message:"Andamento registrado na redação."});
     }
     if (request.method === "GET" && url.pathname === "/api/review") {
       return sendJson(response, 200, await reviewQueue());
@@ -307,6 +369,17 @@ const server = createServer(async (request, response) => {
       const entry = normalizeEntry(input, url.pathname === "/api/draft" ? "draft" : "published");
       const choice = readChoice({...input, id:entry.id});
       const placementOnly = url.pathname === "/api/placement";
+      let caseToApply;
+      if (url.pathname === "/api/publish") {
+        const desk=await loadDesk(privateEditorialDir);
+        const matches=caseItem=>entry.id===caseItem.publicRecordId || entry.id===caseItem.briefId || entry.id==="pauteiro-"+caseItem.briefId;
+        caseToApply=input.plantaoKey ? desk.cases.find(c=>c.key===input.plantaoKey && matches(c)) : desk.cases.find(matches);
+        if (input.plantaoKey && !caseToApply) return sendJson(response,409,{error:"A ficha editorial mudou. Reabra a pauta."});
+        if (caseToApply) {
+          const reason=publicationGate(caseToApply,{verified:input.verified,brief:input.plantaoBrief});
+          if (reason) return sendJson(response,409,{error:reason});
+        }
+      }
       const previous = await readJson(overridesPath, { schemaVersion: 1, stories: [] });
       const stories = await catalog();
       const original = stories.find((item) => item.id === entry.id) || null;
@@ -345,6 +418,16 @@ const server = createServer(async (request, response) => {
         drafts.drafts = placementOnly ? (drafts.drafts || []).map(d => d.id === entry.id ? {...d, ...choice, relatedTo:choice.relatedTo || ''} : d)
           : (drafts.drafts || []).filter((item) => item.id !== entry.id);
         await atomicJson(draftsPath, drafts);
+        if (caseToApply) {
+          try {
+            const events=await readJson(eventsPath,{});
+            const row={id:randomUUID(),at:new Date().toISOString(),type:"aplicacao",note:"Texto aprovado pelo editor e aplicado ao site local.",brief:caseToApply.brief};
+            events[caseToApply.key]=[...(events[caseToApply.key] || []),row];
+            await atomicJson(eventsPath,events);
+          } catch (error) {
+            return sendJson(response,200,{ok:true,message:"Matéria validada e aplicada ao site local. Falhou o registro do andamento no plantão: "+error.message});
+          }
+        }
         return sendJson(response, 200, { ok: true, message: "Matéria aplicada e validada no site local. A versão pública ainda depende do envio do projeto.", localPath: `${siteBase}base/${entry.kind === "new" ? `julho-documento-${entry.id}` : original?.path.split("/").filter(Boolean).at(-1)}/` });
       } catch (error) {
         await atomicJson(overridesPath, previous);

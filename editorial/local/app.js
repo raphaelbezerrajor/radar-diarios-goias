@@ -7,6 +7,7 @@ const fields = {
 let state = { stories: [], overrides: [], placements: [], drafts: [], csrf: "", siteBase: "/radar-diarios-goias/" };
 let selectedId = null;
 let selectedKind = "edit";
+let selectedCase = null;
 let selectedSourceHash = "";
 let selectedPath = "";
 let working = false;
@@ -159,8 +160,10 @@ function paragraphs() {
 
 function currentEntry() {
   return {
-    kind: selectedKind, id: selectedId,
+    kind: selectedKind, id: selectedId, verified:$("verified").checked,
+    ...(selectedCase ? {plantaoKey:selectedCase.key,plantaoBrief:selectedCase.brief} : {}),
     sectionId: $("section-id").value, placement: $("placement").value,
+    ...($("placement").value === "capa" && $("cover-position").value ? {coverPosition:Number($("cover-position").value)} : {}),
     relatedTo: $("related-to").disabled ? "" : $("related-to").value,
     city: fields.city.value.trim(), date: fields.date.value, scope: fields.scope.value,
     type: fields.type.value.trim(), importance: Number(fields.importance.value) || 80,
@@ -178,9 +181,7 @@ function renderPreview() {
   const container = $("preview-body");
   container.replaceChildren();
   for (const paragraph of paragraphs()) {
-    const node = document.createElement("p");
-    node.textContent = paragraph;
-    container.appendChild(node);
+    container.appendChild(articleParagraph(paragraph));
   }
 }
 
@@ -211,6 +212,8 @@ function updateRelated(parentId = "", query = "") {
 function setFields(item) {
   $("section-id").value = item.sectionId || "";
   $("placement").value = item.placement || "editoria";
+  $("cover-position").value = String(item.coverPosition || "");
+  $("cover-position-field").hidden = $("placement").value !== "capa";
   $("also-related").checked = Boolean(item.relatedTo && item.placement !== "relacionada");
   $("related-search").value = "";
   updateRelated(item.relatedTo);
@@ -244,6 +247,7 @@ function setFields(item) {
 }
 
 function selectStory(id) {
+  selectedCase=null;
   const story = state.stories.find((item) => item.id === id);
   if (story?.recordType === "record") {
     const draftId = `pauteiro-${story.id}`;
@@ -269,6 +273,7 @@ function selectStory(id) {
 }
 
 function newStory() {
+  selectedCase=null;
   selectedId = `pauteiro-${crypto.randomUUID()}`;
   selectedKind = "new";
   selectedPath = "";
@@ -341,10 +346,10 @@ async function save(route) {
   try {
     const input = currentEntry();
     const {id, sectionId, placement, relatedTo} = input;
-    const distribution = {id, sectionId, placement, relatedTo};
+    const distribution = {id, sectionId, placement, relatedTo, ...(input.coverPosition ? {coverPosition:input.coverPosition} : {})};
     const result = await send(route, placementOnly ? distribution : input);
     if (placementOnly) {
-      state.placements = [...state.placements.filter(p => p.id !== id), distribution];
+      await refresh();
       const draft = state.drafts.find(d => d.id === input.id);
       if (draft) Object.assign(draft, distribution);
       status("Distribuição aplicada e validada no site local.");
@@ -360,6 +365,39 @@ async function save(route) {
   }
 }
 
+document.addEventListener("plantao:editar", async ({detail:item}) => {
+  try {
+    if (!state.csrf) await refresh();
+    if (item.updatePublic) {
+      const original = state.stories.find(s=>s.id===item.publicRecordId && s.recordType==="story");
+      if (!original) throw Error("A matéria pública ainda não consta do índice local. Confira a publicação pelo link da ficha.");
+      const draft = state.drafts.find(d=>d.id===original.id);
+      selectStory(original.id);
+      if (!draft) {
+        fields.title.value=item.title; fields.deck.value=item.deck;
+        const body=[...item.paragraphs];
+        if (body.length && !body.some(p=>p.includes(item.source.url))) body[0]+=" [Decisão mais recente]("+item.source.url+")";
+        fields.body.value=body.join("\n\n"); renderPreview(); $("verified").checked=false;
+      }
+      selectedCase=item;
+      $("editor-heading").scrollIntoView({block:"start"});return;
+    }
+    const key = item.briefId;
+    const source = state.stories.find(s=>s.id===key && s.recordType==="story");
+    const id = source?.id || "pauteiro-"+key;
+    const applied = state.stories.find(s=>s.id===id && s.recordType==="story");
+    if (applied || state.drafts.some(d=>d.id===id)) selectStory(id);
+    else {
+      selectedId=id; selectedKind="new"; selectedPath="";
+      setFields({title:item.title,deck:item.deck,paragraphs:item.paragraphs,city:item.city,date:item.actDate,
+        scope:item.source.id==="doego"?"Estadual":"Municipal", sourceLabel:item.source.label,
+        sourceUrl:item.source.url,sourceHash:item.source.documentSha256,documentReference:item.source.documentReference,
+        type:"Notícia documental",placement:"editoria"});
+    }
+    selectedCase=item;
+    $("editor-heading").scrollIntoView({block:"start"});
+  } catch(e) { status(e.message,true); }
+});
 $("new-button").addEventListener("click", newStory);
 function showReviewQueue() {
   if (location.hash === "#revisao") $("revisao").open = true;
@@ -372,6 +410,7 @@ $("catalog-filter").addEventListener("change", renderList);
 $("save-draft").addEventListener("click", () => save("/api/draft"));
 $("apply-placement").addEventListener("click", () => save("/api/placement"));
 $("placement").addEventListener("change", () => {
+  $("cover-position-field").hidden = $("placement").value !== "capa";
   $("related-search").value = "";
   updateRelated($("related-to").value);
 });

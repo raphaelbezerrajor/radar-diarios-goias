@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="/radar-diarios-goias/assets/caderno/papel.css">
   <link rel="stylesheet" href="/redacao/style.css">
   <script type="module" src="/redacao/app.js"></script>
+  <script type="module" src="/redacao/plantao.js"></script>
 </head>
 <body>
   <a class="skip" href="#edicao">Ir para a mesa de edição</a>
@@ -15,10 +16,16 @@
     <div class="topline"><div class="wrap">Goiás · Agência de notícias documentais</div></div>
     <div class="wrap masthead-inner"><a class="brand" href="/redacao/">Pauteiro<span>.</span></a><span class="local-label">Redação local</span></div>
     <nav class="wrap masthead-links" aria-label="Redação">
-      <a href="#edicao">Mesa de edição</a><a href="#revisao">Fila de revisão</a><a href="/radar-diarios-goias/" target="_blank" rel="noopener">Ver capa local ↗</a>
+      <a href="#plantao">Plantão</a><a href="/redacao/justica/">Justiça · TJGO e MPGO</a><a href="#edicao">Mesa de edição</a><a href="#revisao">Fila de revisão</a><a href="/radar-diarios-goias/" target="_blank" rel="noopener">Ver capa local ↗</a>
     </nav>
   </header>
   <main class="wrap">
+    <section class="plantao" id="plantao" aria-labelledby="plantao-title">
+      <div class="plantao-head"><h1 id="plantao-title">Plantão da redação</h1><button id="plantao-update" type="button">Atualizar</button></div>
+      <p id="plantao-status" role="status">Carregando a edição…</p>
+      <p id="plantao-summary"></p><div id="plantao-lists"></div>
+      <section id="plantao-detail" aria-live="polite"></section>
+    </section>
     <section class="intro" id="edicao"><h1>Mesa de edição</h1><p>Busque um ato ou uma matéria para editar o texto, conferir a fonte e escolher onde a notícia aparece.</p></section>
     <details class="queue-drawer" id="revisao">
       <summary>Fila de revisão <span id="review-count" role="status">Carregando pautas…</span></summary>
@@ -55,6 +62,7 @@
               <div><label for="placement">Onde aparece</label><select id="placement" required>
                 <option value="editoria">Somente na editoria</option><option value="capa">Capa e editoria</option><option value="relacionada">Apenas como leitura relacionada</option>
               </select></div></div>
+            <label id="cover-position-field" hidden>Posição editorial na capa<select id="cover-position"><option value="">Ordem da edição</option><option value="1">Manchete</option><option value="2">Segunda chamada</option></select></label>
             <label id="also-related-field"><input type="checkbox" id="also-related"> Vincular também em “Leia também”</label>
             <div id="related-field" hidden>
               <label for="related-search">Buscar matéria principal</label>
