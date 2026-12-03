@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Pauteiro",
   "purpose": "Conferencia diaria de diarios municipais e fila de leitura ato a ato",
-  "generated_at": "2026-12-03T20:30:25.665Z",
+  "generated_at": "2026-12-03T22:30:26.042Z",
   "timezone": "America/Sao_Paulo",
   "range": {
     "from": "2026-06-01",
@@ -25,10 +25,10 @@
     "sources": 5,
     "sources_ok": 5,
     "municipalities": 7,
-    "editions": 648,
-    "downloaded": 646,
+    "editions": 649,
+    "downloaded": 647,
     "failed_downloads": 2,
-    "extraction_pending": 648
+    "extraction_pending": 649
   },
   "daily_check_windows": [
     {
@@ -3266,7 +3266,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-03T20:30:20.883Z",
+      "checked_at": "2026-12-03T22:30:20.517Z",
       "range_checked": {
         "from": "2026-11-26",
         "to": "2026-12-03"
@@ -5678,7 +5678,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-03T20:30:22.041Z",
+      "checked_at": "2026-12-03T22:30:21.795Z",
       "range_checked": {
         "from": "2026-11-26",
         "to": "2026-12-03"
@@ -8034,7 +8034,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-03T20:30:22.894Z",
+      "checked_at": "2026-12-03T22:30:23.846Z",
       "range_checked": {
         "from": "2026-11-26",
         "to": "2026-12-03"
@@ -10279,31 +10279,50 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "goiania:do_20261203_000008916.pdf",
+          "source_edition_id": "do_20261203_000008916.pdf",
+          "edition_number": "8916",
+          "date": "2026-12-03",
+          "published_at": null,
+          "publication_timestamp_kind": "file_last_modified_only",
+          "extraordinary": false,
+          "official_url": "https://www.goiania.go.gov.br/shtml/portal/casacivil/lista_diarios.asp?ano=2026",
+          "file_url": "https://www.goiania.go.gov.br/Download/legislacao/diariooficial/2026/do_20261203_000008916.pdf",
+          "local_path": "data/raw/municipal-diaries/goiania/2026/12/2026-12-03-8916.pdf",
+          "bytes": 8175458,
+          "sha256": "2566c5fb22c73d9c49e874f7fecb8319d31ce2301746c450a6433dd70abfd7c0",
+          "last_modified": "Thu, 03 Dec 2026 21:00:56 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-03T20:30:24.107Z",
+      "checked_at": "2026-12-03T22:30:25.116Z",
       "range_checked": {
         "from": "2026-11-26",
         "to": "2026-12-03"
       },
       "summary": {
-        "editions_total": 116,
-        "editions_in_checked_range": 5,
-        "downloaded": 116,
+        "editions_total": 117,
+        "editions_in_checked_range": 6,
+        "downloaded": 117,
         "failed_downloads": 0,
-        "extraction_pending": 116,
+        "extraction_pending": 117,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-02",
+        "last_date": "2026-12-03",
         "observed_upload_times": {
           "all": null,
           "ordinary": null,
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 116,
+          "observations": 117,
           "earliest": "11:39",
-          "median": "18:04",
+          "median": "18:03",
           "latest": "21:20"
         }
       }
@@ -12590,7 +12609,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-03T20:30:24.560Z",
+      "checked_at": "2026-12-03T22:30:25.580Z",
       "range_checked": {
         "from": "2026-11-26",
         "to": "2026-12-03"
