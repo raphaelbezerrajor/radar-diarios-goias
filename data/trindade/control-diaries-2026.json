@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T22:30:04.964Z",
+  "generated_at": "2026-12-04T12:56:48.694Z",
   "timezone": "America/Sao_Paulo",
   "range": {
-    "from": "2026-11-26",
-    "to": "2026-12-03"
+    "from": "2026-11-27",
+    "to": "2026-12-04"
   },
   "summary": {
     "sources": 2,
-    "editions": 242,
-    "current_editions": 17,
-    "valid_pdfs": 242,
+    "editions": 244,
+    "current_editions": 16,
+    "valid_pdfs": 244,
     "failed_downloads": 0
   },
   "sources": [
@@ -19,13 +19,13 @@
       "name": "Diario Oficial do Estado de Goias",
       "official_url": "https://diariooficial.abc.go.gov.br/",
       "collection_method": "api_publica_oficial_e_pdf_certificado",
-      "generated_at": "2026-12-03T22:30:04.660Z",
+      "generated_at": "2026-12-04T12:56:48.394Z",
       "range": {
         "from": "2026-08-04",
-        "to": "2026-12-03",
+        "to": "2026-12-04",
         "last_checked": {
-          "from": "2026-11-26",
-          "to": "2026-12-03"
+          "from": "2026-11-27",
+          "to": "2026-12-04"
         }
       },
       "source_warning": null,
@@ -2748,6 +2748,40 @@
           "download_status": "download_success",
           "validation_status": "valid_pdf",
           "error": null
+        },
+        {
+          "id": "doego:7470",
+          "source_edition_id": "7470",
+          "edition_number": "24918",
+          "date": "2026-12-03",
+          "supplement": true,
+          "pages": 10,
+          "official_url": "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7470/",
+          "file_url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/7470",
+          "local_path": "data/raw/doego/2026/12/doego-2026-12-03-edicao-7470-suplemento.pdf",
+          "bytes": 615943,
+          "sha256": "3fe557d085daf55f53a93f53affcef48238e399a00ad9ea577856573a25a8485",
+          "last_modified": "Fri, 4 Dec 2026 02:08:06 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "error": null
+        },
+        {
+          "id": "doego:7471",
+          "source_edition_id": "7471",
+          "edition_number": "24919",
+          "date": "2026-12-04",
+          "supplement": false,
+          "pages": 48,
+          "official_url": "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7471/",
+          "file_url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/7471",
+          "local_path": "data/raw/doego/2026/12/doego-2026-12-04-edicao-7471.pdf",
+          "bytes": 3415772,
+          "sha256": "8a7d270d5de5bbe0346219b0df406c623b1a46026b076beac6b8b06e470e3bc1",
+          "last_modified": "Fri, 4 Dec 2026 10:56:17 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "error": null
         }
       ]
     },
@@ -2756,13 +2790,13 @@
       "name": "Diario Eletronico de Contas do TCE-GO",
       "official_url": "https://dec.tce.go.gov.br/",
       "collection_method": "calendario_publico_oficial_e_pdf",
-      "generated_at": "2026-12-03T22:30:04.964Z",
+      "generated_at": "2026-12-04T12:56:48.694Z",
       "range": {
         "from": "2026-08-04",
-        "to": "2026-12-03",
+        "to": "2026-12-04",
         "last_checked": {
-          "from": "2026-11-26",
-          "to": "2026-12-03"
+          "from": "2026-11-27",
+          "to": "2026-12-04"
         }
       },
       "source_warning": null,
