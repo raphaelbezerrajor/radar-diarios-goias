@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Pauteiro",
   "purpose": "Conferencia diaria de diarios municipais e fila de leitura ato a ato",
-  "generated_at": "2026-12-04T12:57:18.390Z",
+  "generated_at": "2026-12-04T20:30:27.375Z",
   "timezone": "America/Sao_Paulo",
   "range": {
     "from": "2026-06-01",
@@ -25,10 +25,10 @@
     "sources": 5,
     "sources_ok": 5,
     "municipalities": 7,
-    "editions": 652,
-    "downloaded": 650,
+    "editions": 653,
+    "downloaded": 651,
     "failed_downloads": 2,
-    "extraction_pending": 652
+    "extraction_pending": 653
   },
   "daily_check_windows": [
     {
@@ -3285,7 +3285,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-04T12:57:13.258Z",
+      "checked_at": "2026-12-04T20:30:23.263Z",
       "range_checked": {
         "from": "2026-11-27",
         "to": "2026-12-04"
@@ -5716,7 +5716,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-04T12:57:14.439Z",
+      "checked_at": "2026-12-04T20:30:24.453Z",
       "range_checked": {
         "from": "2026-11-27",
         "to": "2026-12-04"
@@ -8069,22 +8069,41 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "aparecida:3101",
+          "source_edition_id": "3101",
+          "edition_number": "2989",
+          "date": "2026-12-04",
+          "published_at": null,
+          "publication_timestamp_kind": "date_only",
+          "extraordinary": false,
+          "official_url": "https://doe.aparecida.go.gov.br/",
+          "file_url": "https://webio.aparecida.go.gov.br/diariooficial/download/2989",
+          "local_path": "data/raw/municipal-diaries/aparecida/2026/12/2026-12-04-2989.pdf",
+          "bytes": 5271118,
+          "sha256": "9d24f07984347cf9ca660a7a3cf9a51c5c037e857638d0fca33008c9fa3a26b8",
+          "last_modified": null,
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-04T12:57:15.233Z",
+      "checked_at": "2026-12-04T20:30:25.129Z",
       "range_checked": {
         "from": "2026-11-27",
         "to": "2026-12-04"
       },
       "summary": {
-        "editions_total": 121,
-        "editions_in_checked_range": 5,
-        "downloaded": 121,
+        "editions_total": 122,
+        "editions_in_checked_range": 6,
+        "downloaded": 122,
         "failed_downloads": 0,
-        "extraction_pending": 121,
+        "extraction_pending": 122,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-03",
+        "last_date": "2026-12-04",
         "observed_upload_times": {
           "all": null,
           "ordinary": null,
@@ -10339,7 +10358,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-04T12:57:16.461Z",
+      "checked_at": "2026-12-04T20:30:26.266Z",
       "range_checked": {
         "from": "2026-11-27",
         "to": "2026-12-04"
@@ -12666,7 +12685,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-04T12:57:16.939Z",
+      "checked_at": "2026-12-04T20:30:26.695Z",
       "range_checked": {
         "from": "2026-11-27",
         "to": "2026-12-04"
