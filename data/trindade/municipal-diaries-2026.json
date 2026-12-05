@@ -2,14 +2,14 @@
   "schema_version": 1,
   "project": "Pauteiro",
   "purpose": "Conferencia diaria de diarios municipais e fila de leitura ato a ato",
-  "generated_at": "2026-12-04T22:30:27.397Z",
+  "generated_at": "2026-12-05T12:35:04.874Z",
   "timezone": "America/Sao_Paulo",
   "range": {
     "from": "2026-06-01",
-    "to": "2026-12-04",
+    "to": "2026-12-05",
     "last_checked": {
-      "from": "2026-11-27",
-      "to": "2026-12-04"
+      "from": "2026-11-28",
+      "to": "2026-12-05"
     }
   },
   "monitored_municipalities": [
@@ -25,10 +25,10 @@
     "sources": 5,
     "sources_ok": 5,
     "municipalities": 7,
-    "editions": 654,
-    "downloaded": 652,
+    "editions": 655,
+    "downloaded": 653,
     "failed_downloads": 2,
-    "extraction_pending": 654
+    "extraction_pending": 655
   },
   "daily_check_windows": [
     {
@@ -3285,14 +3285,14 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-04T22:30:21.885Z",
+      "checked_at": "2026-12-05T12:34:59.040Z",
       "range_checked": {
-        "from": "2026-11-27",
-        "to": "2026-12-04"
+        "from": "2026-11-28",
+        "to": "2026-12-05"
       },
       "summary": {
         "editions_total": 169,
-        "editions_in_checked_range": 8,
+        "editions_in_checked_range": 7,
         "downloaded": 167,
         "failed_downloads": 2,
         "extraction_pending": 169,
@@ -5713,31 +5713,50 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "anapolis:26368",
+          "source_edition_id": "26368",
+          "edition_number": "4.084/2026",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04 20:06:56",
+          "publication_timestamp_kind": "official_file_created_timestamp",
+          "extraordinary": false,
+          "official_url": "https://dom.anapolis.go.gov.br/diarios/lista/26368",
+          "file_url": "https://diariooficial.s3.us-east-2.amazonaws.com/cliente/pf_anapolis/27590/9PhG69eoWcLwqeFpfKDIeTuxwYIpQDVQNp9xW1gg.pdf",
+          "local_path": "data/raw/municipal-diaries/anapolis/2026/12/2026-12-04-4.084-2026.pdf",
+          "bytes": 461446,
+          "sha256": "85ab9810859c7e7cce39eff9f38f138f945970244c35acf7eb355c742562f0cc",
+          "last_modified": "Fri, 04 Dec 2026 23:07:01 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-04T22:30:23.100Z",
+      "checked_at": "2026-12-05T12:35:00.359Z",
       "range_checked": {
-        "from": "2026-11-27",
-        "to": "2026-12-04"
+        "from": "2026-11-28",
+        "to": "2026-12-05"
       },
       "summary": {
-        "editions_total": 125,
+        "editions_total": 126,
         "editions_in_checked_range": 5,
-        "downloaded": 125,
+        "downloaded": 126,
         "failed_downloads": 0,
-        "extraction_pending": 125,
+        "extraction_pending": 126,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-03",
+        "last_date": "2026-12-04",
         "observed_upload_times": {
           "all": {
-            "observations": 125,
+            "observations": 126,
             "earliest": "01:41",
             "median": "21:11",
             "latest": "23:57"
           },
           "ordinary": {
-            "observations": 125,
+            "observations": 126,
             "earliest": "01:41",
             "median": "21:11",
             "latest": "23:57"
@@ -5745,7 +5764,7 @@
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 85,
+          "observations": 86,
           "earliest": "01:41",
           "median": "21:00",
           "latest": "23:31"
@@ -8091,14 +8110,14 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-04T22:30:24.339Z",
+      "checked_at": "2026-12-05T12:35:02.061Z",
       "range_checked": {
-        "from": "2026-11-27",
-        "to": "2026-12-04"
+        "from": "2026-11-28",
+        "to": "2026-12-05"
       },
       "summary": {
         "editions_total": 122,
-        "editions_in_checked_range": 6,
+        "editions_in_checked_range": 5,
         "downloaded": 122,
         "failed_downloads": 0,
         "extraction_pending": 122,
@@ -10377,14 +10396,14 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-04T22:30:25.571Z",
+      "checked_at": "2026-12-05T12:35:03.238Z",
       "range_checked": {
-        "from": "2026-11-27",
-        "to": "2026-12-04"
+        "from": "2026-11-28",
+        "to": "2026-12-05"
       },
       "summary": {
         "editions_total": 118,
-        "editions_in_checked_range": 6,
+        "editions_in_checked_range": 5,
         "downloaded": 118,
         "failed_downloads": 0,
         "extraction_pending": 118,
@@ -12704,14 +12723,14 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-04T22:30:26.044Z",
+      "checked_at": "2026-12-05T12:35:03.671Z",
       "range_checked": {
-        "from": "2026-11-27",
-        "to": "2026-12-04"
+        "from": "2026-11-28",
+        "to": "2026-12-05"
       },
       "summary": {
         "editions_total": 120,
-        "editions_in_checked_range": 6,
+        "editions_in_checked_range": 5,
         "downloaded": 120,
         "failed_downloads": 0,
         "extraction_pending": 120,
