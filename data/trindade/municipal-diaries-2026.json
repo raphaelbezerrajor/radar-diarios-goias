@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Pauteiro",
   "purpose": "Conferencia diaria de diarios municipais e fila de leitura ato a ato",
-  "generated_at": "2026-12-07T03:30:33.966Z",
+  "generated_at": "2026-12-07T09:30:28.286Z",
   "timezone": "America/Sao_Paulo",
   "range": {
     "from": "2026-06-01",
@@ -25,10 +25,10 @@
     "sources": 5,
     "sources_ok": 5,
     "municipalities": 7,
-    "editions": 656,
-    "downloaded": 654,
+    "editions": 657,
+    "downloaded": 655,
     "failed_downloads": 2,
-    "extraction_pending": 656
+    "extraction_pending": 657
   },
   "daily_check_windows": [
     {
@@ -3304,7 +3304,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-07T03:30:26.552Z",
+      "checked_at": "2026-12-07T09:30:21.777Z",
       "range_checked": {
         "from": "2026-11-30",
         "to": "2026-12-07"
@@ -5754,7 +5754,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-07T03:30:27.746Z",
+      "checked_at": "2026-12-07T09:30:22.929Z",
       "range_checked": {
         "from": "2026-11-30",
         "to": "2026-12-07"
@@ -8129,7 +8129,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-07T03:30:29.465Z",
+      "checked_at": "2026-12-07T09:30:23.692Z",
       "range_checked": {
         "from": "2026-11-30",
         "to": "2026-12-07"
@@ -10415,7 +10415,7 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-07T03:30:32.422Z",
+      "checked_at": "2026-12-07T09:30:26.588Z",
       "range_checked": {
         "from": "2026-11-30",
         "to": "2026-12-07"
@@ -12739,29 +12739,48 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "senador-canedo:4npqodh545",
+          "source_edition_id": "4npqodh545",
+          "edition_number": "4npqodh545",
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T06:00:00.143Z",
+          "publication_timestamp_kind": "calendar_timestamp_not_upload_time",
+          "extraordinary": false,
+          "official_url": "https://diario.senadorcanedo.go.gov.br/diario/4npqodh545",
+          "file_url": "https://diario.senadorcanedo.go.gov.br/api/diarios/di%C3%A1rio?d=07-12-2026",
+          "local_path": "data/raw/municipal-diaries/senador-canedo/2026/12/2026-12-07-4npqodh545.pdf",
+          "bytes": 341866,
+          "sha256": "2dcebd7a82d9a6d1d3c0c102dd5762bc4615577881dd74a622c48fbb166cbe84",
+          "last_modified": "Mon, 07 Dec 2026 06:00:02 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-07T03:30:32.879Z",
+      "checked_at": "2026-12-07T09:30:27.006Z",
       "range_checked": {
         "from": "2026-11-30",
         "to": "2026-12-07"
       },
       "summary": {
-        "editions_total": 120,
-        "editions_in_checked_range": 5,
-        "downloaded": 120,
+        "editions_total": 121,
+        "editions_in_checked_range": 6,
+        "downloaded": 121,
         "failed_downloads": 0,
-        "extraction_pending": 120,
+        "extraction_pending": 121,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-04",
+        "last_date": "2026-12-07",
         "observed_upload_times": {
           "all": null,
           "ordinary": null,
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 24,
+          "observations": 25,
           "earliest": "03:00",
           "median": "03:00",
           "latest": "03:00"
