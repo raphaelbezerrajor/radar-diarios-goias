@@ -2,14 +2,14 @@
   "schema_version": 1,
   "project": "Pauteiro",
   "purpose": "Conferencia diaria de diarios municipais e fila de leitura ato a ato",
-  "generated_at": "2026-12-06T22:30:27.681Z",
+  "generated_at": "2026-12-07T03:30:33.966Z",
   "timezone": "America/Sao_Paulo",
   "range": {
     "from": "2026-06-01",
-    "to": "2026-12-06",
+    "to": "2026-12-07",
     "last_checked": {
-      "from": "2026-11-29",
-      "to": "2026-12-06"
+      "from": "2026-11-30",
+      "to": "2026-12-07"
     }
   },
   "monitored_municipalities": [
@@ -25,10 +25,10 @@
     "sources": 5,
     "sources_ok": 5,
     "municipalities": 7,
-    "editions": 655,
-    "downloaded": 653,
+    "editions": 656,
+    "downloaded": 654,
     "failed_downloads": 2,
-    "extraction_pending": 655
+    "extraction_pending": 656
   },
   "daily_check_windows": [
     {
@@ -3282,22 +3282,41 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "agm:114684",
+          "source_edition_id": "114684",
+          "edition_number": "3759",
+          "date": "2026-12-07",
+          "published_at": null,
+          "publication_timestamp_kind": "official_upload_timestamp",
+          "extraordinary": false,
+          "official_url": "https://www.diariomunicipal.com.br/agm/",
+          "file_url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=3392&i=publicado_114684_2026-12-04_v1p1.pdf",
+          "local_path": "data/raw/municipal-diaries/agm/2026/12/2026-12-07-3759.pdf",
+          "bytes": 1373403,
+          "sha256": "702326b584e8791dc55be345e8cbf4adc5bb982eab1772d8ffe6e334c530d2a9",
+          "last_modified": null,
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-06T22:30:22.292Z",
+      "checked_at": "2026-12-07T03:30:26.552Z",
       "range_checked": {
-        "from": "2026-11-29",
-        "to": "2026-12-06"
+        "from": "2026-11-30",
+        "to": "2026-12-07"
       },
       "summary": {
-        "editions_total": 169,
-        "editions_in_checked_range": 7,
-        "downloaded": 167,
+        "editions_total": 170,
+        "editions_in_checked_range": 8,
+        "downloaded": 168,
         "failed_downloads": 2,
-        "extraction_pending": 169,
+        "extraction_pending": 170,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-04",
+        "last_date": "2026-12-07",
         "observed_upload_times": {
           "all": {
             "observations": 95,
@@ -5735,10 +5754,10 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-06T22:30:23.607Z",
+      "checked_at": "2026-12-07T03:30:27.746Z",
       "range_checked": {
-        "from": "2026-11-29",
-        "to": "2026-12-06"
+        "from": "2026-11-30",
+        "to": "2026-12-07"
       },
       "summary": {
         "editions_total": 126,
@@ -8110,10 +8129,10 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-06T22:30:24.476Z",
+      "checked_at": "2026-12-07T03:30:29.465Z",
       "range_checked": {
-        "from": "2026-11-29",
-        "to": "2026-12-06"
+        "from": "2026-11-30",
+        "to": "2026-12-07"
       },
       "summary": {
         "editions_total": 122,
@@ -10396,10 +10415,10 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-06T22:30:26.965Z",
+      "checked_at": "2026-12-07T03:30:32.422Z",
       "range_checked": {
-        "from": "2026-11-29",
-        "to": "2026-12-06"
+        "from": "2026-11-30",
+        "to": "2026-12-07"
       },
       "summary": {
         "editions_total": 118,
@@ -12723,10 +12742,10 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-06T22:30:27.419Z",
+      "checked_at": "2026-12-07T03:30:32.879Z",
       "range_checked": {
-        "from": "2026-11-29",
-        "to": "2026-12-06"
+        "from": "2026-11-30",
+        "to": "2026-12-07"
       },
       "summary": {
         "editions_total": 120,
