@@ -2,14 +2,14 @@
   "schema_version": 1,
   "project": "Pauteiro",
   "purpose": "Conferencia diaria de diarios municipais e fila de leitura ato a ato",
-  "generated_at": "2026-12-15T20:30:25.398Z",
+  "generated_at": "2026-12-16T15:17:14.744Z",
   "timezone": "America/Sao_Paulo",
   "range": {
     "from": "2026-06-01",
-    "to": "2026-12-15",
+    "to": "2026-12-16",
     "last_checked": {
-      "from": "2026-12-08",
-      "to": "2026-12-15"
+      "from": "2026-12-09",
+      "to": "2026-12-16"
     }
   },
   "monitored_municipalities": [
@@ -25,10 +25,10 @@
     "sources": 5,
     "sources_ok": 5,
     "municipalities": 7,
-    "editions": 687,
-    "downloaded": 685,
+    "editions": 692,
+    "downloaded": 690,
     "failed_downloads": 2,
-    "extraction_pending": 687
+    "extraction_pending": 692
   },
   "daily_check_windows": [
     {
@@ -3434,22 +3434,41 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "agm:114691",
+          "source_edition_id": "114691",
+          "edition_number": "3766",
+          "date": "2026-12-16",
+          "published_at": null,
+          "publication_timestamp_kind": "official_upload_timestamp",
+          "extraordinary": false,
+          "official_url": "https://www.diariomunicipal.com.br/agm/",
+          "file_url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=3392&i=publicado_114691_2026-12-15_v1p1.pdf",
+          "local_path": "data/raw/municipal-diaries/agm/2026/12/2026-12-16-3766.pdf",
+          "bytes": 1631266,
+          "sha256": "5a5ca9558b9f011a6b8ab3d72d5461dd0d7ae6113c544ce6e43631d331a3ec7e",
+          "last_modified": null,
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-15T20:30:20.586Z",
+      "checked_at": "2026-12-16T15:17:08.075Z",
       "range_checked": {
-        "from": "2026-12-08",
-        "to": "2026-12-15"
+        "from": "2026-12-09",
+        "to": "2026-12-16"
       },
       "summary": {
-        "editions_total": 177,
-        "editions_in_checked_range": 7,
-        "downloaded": 175,
+        "editions_total": 178,
+        "editions_in_checked_range": 6,
+        "downloaded": 176,
         "failed_downloads": 2,
-        "extraction_pending": 177,
+        "extraction_pending": 178,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-15",
+        "last_date": "2026-12-16",
         "observed_upload_times": {
           "all": {
             "observations": 95,
@@ -5979,31 +5998,50 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "anapolis:26632",
+          "source_edition_id": "26632",
+          "edition_number": "4.091/2026",
+          "date": "2026-12-15",
+          "published_at": "2026-12-15 19:34:51",
+          "publication_timestamp_kind": "official_file_created_timestamp",
+          "extraordinary": false,
+          "official_url": "https://dom.anapolis.go.gov.br/diarios/lista/26632",
+          "file_url": "https://diariooficial.s3.us-east-2.amazonaws.com/cliente/pf_anapolis/27853/EUVJBOFb9gc4fJZOXgZ17gkfaOY7ARbdsLgBadjr.pdf",
+          "local_path": "data/raw/municipal-diaries/anapolis/2026/12/2026-12-15-4.091-2026.pdf",
+          "bytes": 535139,
+          "sha256": "5236b0ca9b2257c09d658ab6e14aa448dce8984e007f69114662c9ef5e83c67b",
+          "last_modified": "Tue, 15 Dec 2026 22:34:55 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-15T20:30:21.823Z",
+      "checked_at": "2026-12-16T15:17:09.394Z",
       "range_checked": {
-        "from": "2026-12-08",
-        "to": "2026-12-15"
+        "from": "2026-12-09",
+        "to": "2026-12-16"
       },
       "summary": {
-        "editions_total": 131,
+        "editions_total": 132,
         "editions_in_checked_range": 5,
-        "downloaded": 131,
+        "downloaded": 132,
         "failed_downloads": 0,
-        "extraction_pending": 131,
+        "extraction_pending": 132,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-14",
+        "last_date": "2026-12-15",
         "observed_upload_times": {
           "all": {
-            "observations": 131,
+            "observations": 132,
             "earliest": "01:41",
             "median": "21:11",
             "latest": "23:57"
           },
           "ordinary": {
-            "observations": 131,
+            "observations": 132,
             "earliest": "01:41",
             "median": "21:11",
             "latest": "23:57"
@@ -6011,7 +6049,7 @@
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 91,
+          "observations": 92,
           "earliest": "01:41",
           "median": "21:00",
           "latest": "23:44"
@@ -8468,22 +8506,41 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "aparecida:3108",
+          "source_edition_id": "3108",
+          "edition_number": "2996",
+          "date": "2026-12-15",
+          "published_at": null,
+          "publication_timestamp_kind": "date_only",
+          "extraordinary": false,
+          "official_url": "https://doe.aparecida.go.gov.br/",
+          "file_url": "https://webio.aparecida.go.gov.br/diariooficial/download/2996",
+          "local_path": "data/raw/municipal-diaries/aparecida/2026/12/2026-12-15-2996.pdf",
+          "bytes": 1181042,
+          "sha256": "792d2d4c55e7ba8e6adc4d78aded3ef8338d595864bdb429e8bff2f1a8ea5f40",
+          "last_modified": null,
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-15T20:30:22.845Z",
+      "checked_at": "2026-12-16T15:17:10.537Z",
       "range_checked": {
-        "from": "2026-12-08",
-        "to": "2026-12-15"
+        "from": "2026-12-09",
+        "to": "2026-12-16"
       },
       "summary": {
-        "editions_total": 128,
+        "editions_total": 129,
         "editions_in_checked_range": 5,
-        "downloaded": 128,
+        "downloaded": 129,
         "failed_downloads": 0,
-        "extraction_pending": 128,
+        "extraction_pending": 129,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-14",
+        "last_date": "2026-12-15",
         "observed_upload_times": {
           "all": null,
           "ordinary": null,
@@ -10868,29 +10925,48 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "goiania:do_20261215_000008924.pdf",
+          "source_edition_id": "do_20261215_000008924.pdf",
+          "edition_number": "8924",
+          "date": "2026-12-15",
+          "published_at": null,
+          "publication_timestamp_kind": "file_last_modified_only",
+          "extraordinary": false,
+          "official_url": "https://www.goiania.go.gov.br/shtml/portal/casacivil/lista_diarios.asp?ano=2026",
+          "file_url": "https://www.goiania.go.gov.br/Download/legislacao/diariooficial/2026/do_20261215_000008924.pdf",
+          "local_path": "data/raw/municipal-diaries/goiania/2026/12/2026-12-15-8924.pdf",
+          "bytes": 14949846,
+          "sha256": "90af1996a8cb99407f3b605aae8baabc186e681f7c404ee35e0d899ba3cc65c1",
+          "last_modified": "Tue, 15 Dec 2026 21:19:57 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-15T20:30:24.566Z",
+      "checked_at": "2026-12-16T15:17:12.443Z",
       "range_checked": {
-        "from": "2026-12-08",
-        "to": "2026-12-15"
+        "from": "2026-12-09",
+        "to": "2026-12-16"
       },
       "summary": {
-        "editions_total": 124,
+        "editions_total": 125,
         "editions_in_checked_range": 5,
-        "downloaded": 124,
+        "downloaded": 125,
         "failed_downloads": 0,
-        "extraction_pending": 124,
+        "extraction_pending": 125,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-14",
+        "last_date": "2026-12-15",
         "observed_upload_times": {
           "all": null,
           "ordinary": null,
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 124,
+          "observations": 125,
           "earliest": "11:39",
           "median": "18:04",
           "latest": "21:20"
@@ -13328,29 +13404,48 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "senador-canedo:fj93z9f552",
+          "source_edition_id": "fj93z9f552",
+          "edition_number": "fj93z9f552",
+          "date": "2026-12-16",
+          "published_at": "2026-12-16T06:00:00.721Z",
+          "publication_timestamp_kind": "calendar_timestamp_not_upload_time",
+          "extraordinary": false,
+          "official_url": "https://diario.senadorcanedo.go.gov.br/diario/fj93z9f552",
+          "file_url": "https://diario.senadorcanedo.go.gov.br/api/diarios/di%C3%A1rio?d=16-12-2026",
+          "local_path": "data/raw/municipal-diaries/senador-canedo/2026/12/2026-12-16-fj93z9f552.pdf",
+          "bytes": 288469,
+          "sha256": "e97a447948fc1ac483ccf10dd0874d21fa1b458260a016f4cc4c78ab247cccd7",
+          "last_modified": "Wed, 16 Dec 2026 06:00:02 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-15T20:30:25.055Z",
+      "checked_at": "2026-12-16T15:17:12.876Z",
       "range_checked": {
-        "from": "2026-12-08",
-        "to": "2026-12-15"
+        "from": "2026-12-09",
+        "to": "2026-12-16"
       },
       "summary": {
-        "editions_total": 127,
+        "editions_total": 128,
         "editions_in_checked_range": 6,
-        "downloaded": 127,
+        "downloaded": 128,
         "failed_downloads": 0,
-        "extraction_pending": 127,
+        "extraction_pending": 128,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-15",
+        "last_date": "2026-12-16",
         "observed_upload_times": {
           "all": null,
           "ordinary": null,
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 31,
+          "observations": 32,
           "earliest": "03:00",
           "median": "03:00",
           "latest": "03:00"
