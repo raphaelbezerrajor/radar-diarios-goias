@@ -2,14 +2,14 @@
   "schema_version": 1,
   "project": "Pauteiro",
   "purpose": "Conferencia diaria de diarios municipais e fila de leitura ato a ato",
-  "generated_at": "2026-12-16T22:30:26.828Z",
+  "generated_at": "2026-12-17T12:18:25.999Z",
   "timezone": "America/Sao_Paulo",
   "range": {
     "from": "2026-06-01",
-    "to": "2026-12-16",
+    "to": "2026-12-17",
     "last_checked": {
-      "from": "2026-12-09",
-      "to": "2026-12-16"
+      "from": "2026-12-10",
+      "to": "2026-12-17"
     }
   },
   "monitored_municipalities": [
@@ -25,10 +25,10 @@
     "sources": 5,
     "sources_ok": 5,
     "municipalities": 7,
-    "editions": 694,
-    "downloaded": 692,
+    "editions": 697,
+    "downloaded": 695,
     "failed_downloads": 2,
-    "extraction_pending": 694
+    "extraction_pending": 697
   },
   "daily_check_windows": [
     {
@@ -3453,22 +3453,41 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "agm:114692",
+          "source_edition_id": "114692",
+          "edition_number": "3767",
+          "date": "2026-12-17",
+          "published_at": null,
+          "publication_timestamp_kind": "official_upload_timestamp",
+          "extraordinary": false,
+          "official_url": "https://www.diariomunicipal.com.br/agm/",
+          "file_url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=3392&i=publicado_114692_2026-12-16_v1p1.pdf",
+          "local_path": "data/raw/municipal-diaries/agm/2026/12/2026-12-17-3767.pdf",
+          "bytes": 1722067,
+          "sha256": "5adcb74a496528d64bbecd61aba8a94fbebd513313dbc28e14aa76b7fad2fce7",
+          "last_modified": null,
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-16T22:30:22.486Z",
+      "checked_at": "2026-12-17T12:18:19.701Z",
       "range_checked": {
-        "from": "2026-12-09",
-        "to": "2026-12-16"
+        "from": "2026-12-10",
+        "to": "2026-12-17"
       },
       "summary": {
-        "editions_total": 178,
+        "editions_total": 179,
         "editions_in_checked_range": 6,
-        "downloaded": 176,
+        "downloaded": 177,
         "failed_downloads": 2,
-        "extraction_pending": 178,
+        "extraction_pending": 179,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-16",
+        "last_date": "2026-12-17",
         "observed_upload_times": {
           "all": {
             "observations": 95,
@@ -6017,31 +6036,50 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "anapolis:26797",
+          "source_edition_id": "26797",
+          "edition_number": "4.092/2026",
+          "date": "2026-12-16",
+          "published_at": "2026-12-16 22:01:43",
+          "publication_timestamp_kind": "official_file_created_timestamp",
+          "extraordinary": false,
+          "official_url": "https://dom.anapolis.go.gov.br/diarios/lista/26797",
+          "file_url": "https://diariooficial.s3.us-east-2.amazonaws.com/cliente/pf_anapolis/27952/5WsNe4n8hgTMRCaYl0ZQytEjAzREjpX2DR2mYNVT.pdf",
+          "local_path": "data/raw/municipal-diaries/anapolis/2026/12/2026-12-16-4.092-2026.pdf",
+          "bytes": 413296,
+          "sha256": "fa7b65cdce7564aac367f3b60267880a78e724745b812f7f323dfd9cee8e2655",
+          "last_modified": "Thu, 17 Dec 2026 01:01:46 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-16T22:30:23.787Z",
+      "checked_at": "2026-12-17T12:18:20.956Z",
       "range_checked": {
-        "from": "2026-12-09",
-        "to": "2026-12-16"
+        "from": "2026-12-10",
+        "to": "2026-12-17"
       },
       "summary": {
-        "editions_total": 132,
+        "editions_total": 133,
         "editions_in_checked_range": 5,
-        "downloaded": 132,
+        "downloaded": 133,
         "failed_downloads": 0,
-        "extraction_pending": 132,
+        "extraction_pending": 133,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-15",
+        "last_date": "2026-12-16",
         "observed_upload_times": {
           "all": {
-            "observations": 132,
+            "observations": 133,
             "earliest": "01:41",
             "median": "21:11",
             "latest": "23:57"
           },
           "ordinary": {
-            "observations": 132,
+            "observations": 133,
             "earliest": "01:41",
             "median": "21:11",
             "latest": "23:57"
@@ -6049,7 +6087,7 @@
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 92,
+          "observations": 93,
           "earliest": "01:41",
           "median": "21:00",
           "latest": "23:44"
@@ -8547,14 +8585,14 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-16T22:30:24.506Z",
+      "checked_at": "2026-12-17T12:18:22.265Z",
       "range_checked": {
-        "from": "2026-12-09",
-        "to": "2026-12-16"
+        "from": "2026-12-10",
+        "to": "2026-12-17"
       },
       "summary": {
         "editions_total": 130,
-        "editions_in_checked_range": 6,
+        "editions_in_checked_range": 5,
         "downloaded": 130,
         "failed_downloads": 0,
         "extraction_pending": 130,
@@ -10985,14 +11023,14 @@
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-16T22:30:25.758Z",
+      "checked_at": "2026-12-17T12:18:23.171Z",
       "range_checked": {
-        "from": "2026-12-09",
-        "to": "2026-12-16"
+        "from": "2026-12-10",
+        "to": "2026-12-17"
       },
       "summary": {
         "editions_total": 126,
-        "editions_in_checked_range": 6,
+        "editions_in_checked_range": 5,
         "downloaded": 126,
         "failed_downloads": 0,
         "extraction_pending": 126,
@@ -13461,29 +13499,48 @@
           "validation_status": "valid_pdf",
           "extraction_status": "pending",
           "error": null
+        },
+        {
+          "id": "senador-canedo:v7yxqti553",
+          "source_edition_id": "v7yxqti553",
+          "edition_number": "v7yxqti553",
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T06:00:00.205Z",
+          "publication_timestamp_kind": "calendar_timestamp_not_upload_time",
+          "extraordinary": false,
+          "official_url": "https://diario.senadorcanedo.go.gov.br/diario/v7yxqti553",
+          "file_url": "https://diario.senadorcanedo.go.gov.br/api/diarios/di%C3%A1rio?d=17-12-2026",
+          "local_path": "data/raw/municipal-diaries/senador-canedo/2026/12/2026-12-17-v7yxqti553.pdf",
+          "bytes": 499055,
+          "sha256": "86a0da448af49419107bd7e656a07be1cc395da4a102e3da9d3783bccb63bf9d",
+          "last_modified": "Thu, 17 Dec 2026 06:00:01 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "extraction_status": "pending",
+          "error": null
         }
       ],
       "status": "checked",
-      "checked_at": "2026-12-16T22:30:26.197Z",
+      "checked_at": "2026-12-17T12:18:23.627Z",
       "range_checked": {
-        "from": "2026-12-09",
-        "to": "2026-12-16"
+        "from": "2026-12-10",
+        "to": "2026-12-17"
       },
       "summary": {
-        "editions_total": 128,
+        "editions_total": 129,
         "editions_in_checked_range": 6,
-        "downloaded": 128,
+        "downloaded": 129,
         "failed_downloads": 0,
-        "extraction_pending": 128,
+        "extraction_pending": 129,
         "first_date": "2026-06-01",
-        "last_date": "2026-12-16",
+        "last_date": "2026-12-17",
         "observed_upload_times": {
           "all": null,
           "ordinary": null,
           "extraordinary": null
         },
         "observed_file_last_modified": {
-          "observations": 32,
+          "observations": 33,
           "earliest": "03:00",
           "median": "03:00",
           "latest": "03:00"
