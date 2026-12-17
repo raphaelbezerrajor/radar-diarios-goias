@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T12:17:55.024Z",
+  "generated_at": "2026-12-17T20:30:18.225Z",
   "timezone": "America/Sao_Paulo",
   "range": {
     "from": "2026-12-10",
@@ -8,9 +8,9 @@
   },
   "summary": {
     "sources": 2,
-    "editions": 271,
-    "current_editions": 17,
-    "valid_pdfs": 271,
+    "editions": 272,
+    "current_editions": 18,
+    "valid_pdfs": 272,
     "failed_downloads": 0
   },
   "sources": [
@@ -19,7 +19,7 @@
       "name": "Diario Oficial do Estado de Goias",
       "official_url": "https://diariooficial.abc.go.gov.br/",
       "collection_method": "api_publica_oficial_e_pdf_certificado",
-      "generated_at": "2026-12-17T12:17:54.846Z",
+      "generated_at": "2026-12-17T20:30:18.006Z",
       "range": {
         "from": "2026-08-04",
         "to": "2026-12-17",
@@ -3096,7 +3096,7 @@
       "name": "Diario Eletronico de Contas do TCE-GO",
       "official_url": "https://dec.tce.go.gov.br/",
       "collection_method": "calendario_publico_oficial_e_pdf",
-      "generated_at": "2026-12-17T12:17:55.024Z",
+      "generated_at": "2026-12-17T20:30:18.225Z",
       "range": {
         "from": "2026-08-04",
         "to": "2026-12-17",
@@ -4645,6 +4645,23 @@
           "local_path": "data/raw/tcego/2026/12/tcego-dec-228-2026-12-16.pdf",
           "bytes": 489067,
           "sha256": "7e3fb98d75db09f2ae42e8cdbe7127005ba889cc931f92f8c0edce99d895e9b7",
+          "last_modified": null,
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "error": null
+        },
+        {
+          "id": "tcego:031102142152271",
+          "source_edition_id": "031102142152271",
+          "edition_number": "229",
+          "date": "2026-12-17",
+          "supplement": false,
+          "pages": null,
+          "official_url": "https://dec.tce.go.gov.br/ConsultaDiario/CarregaDocumento?documento=031102142152271",
+          "file_url": "https://dec.tce.go.gov.br/ConsultaDiario/CarregaDocumento?documento=031102142152271",
+          "local_path": "data/raw/tcego/2026/12/tcego-dec-229-2026-12-17.pdf",
+          "bytes": 766899,
+          "sha256": "ba1c37c2b0e90729212174de56785d257de508031f1165d12aa3af7b6b6db5de",
           "last_modified": null,
           "download_status": "download_success",
           "validation_status": "valid_pdf",
