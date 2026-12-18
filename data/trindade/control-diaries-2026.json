@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T22:30:06.754Z",
+  "generated_at": "2026-12-18T21:55:11.948Z",
   "timezone": "America/Sao_Paulo",
   "range": {
-    "from": "2026-12-10",
-    "to": "2026-12-17"
+    "from": "2026-12-11",
+    "to": "2026-12-18"
   },
   "summary": {
     "sources": 2,
-    "editions": 272,
+    "editions": 275,
     "current_editions": 18,
-    "valid_pdfs": 272,
+    "valid_pdfs": 275,
     "failed_downloads": 0
   },
   "sources": [
@@ -19,13 +19,13 @@
       "name": "Diario Oficial do Estado de Goias",
       "official_url": "https://diariooficial.abc.go.gov.br/",
       "collection_method": "api_publica_oficial_e_pdf_certificado",
-      "generated_at": "2026-12-17T22:30:06.615Z",
+      "generated_at": "2026-12-18T21:55:11.372Z",
       "range": {
         "from": "2026-08-04",
-        "to": "2026-12-17",
+        "to": "2026-12-18",
         "last_checked": {
-          "from": "2026-12-10",
-          "to": "2026-12-17"
+          "from": "2026-12-11",
+          "to": "2026-12-18"
         }
       },
       "source_warning": null,
@@ -3088,6 +3088,40 @@
           "download_status": "download_success",
           "validation_status": "valid_pdf",
           "error": null
+        },
+        {
+          "id": "doego:7491",
+          "source_edition_id": "7491",
+          "edition_number": "24928",
+          "date": "2026-12-17",
+          "supplement": true,
+          "pages": 4,
+          "official_url": "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7491/",
+          "file_url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/7491",
+          "local_path": "data/raw/doego/2026/12/doego-2026-12-17-edicao-7491-suplemento.pdf",
+          "bytes": 898813,
+          "sha256": "4ec49b814b4a2491a97d45c45fd227f036bf4044f2c416c822d0f6ef5db2a72a",
+          "last_modified": "Fri, 18 Dec 2026 01:25:17 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "error": null
+        },
+        {
+          "id": "doego:7492",
+          "source_edition_id": "7492",
+          "edition_number": "24929",
+          "date": "2026-12-18",
+          "supplement": false,
+          "pages": 55,
+          "official_url": "https://diariooficial.abc.go.gov.br/portal/visualizacoes/pdf/7492/",
+          "file_url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/7492",
+          "local_path": "data/raw/doego/2026/12/doego-2026-12-18-edicao-7492.pdf",
+          "bytes": 4281626,
+          "sha256": "d1e4daee9707d1ba0ff1290878cbb8537e086179a921d1ca70c15e433e4c193b",
+          "last_modified": "Fri, 18 Dec 2026 10:42:37 GMT",
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "error": null
         }
       ]
     },
@@ -3096,13 +3130,13 @@
       "name": "Diario Eletronico de Contas do TCE-GO",
       "official_url": "https://dec.tce.go.gov.br/",
       "collection_method": "calendario_publico_oficial_e_pdf",
-      "generated_at": "2026-12-17T22:30:06.754Z",
+      "generated_at": "2026-12-18T21:55:11.948Z",
       "range": {
         "from": "2026-08-04",
-        "to": "2026-12-17",
+        "to": "2026-12-18",
         "last_checked": {
-          "from": "2026-12-10",
-          "to": "2026-12-17"
+          "from": "2026-12-11",
+          "to": "2026-12-18"
         }
       },
       "source_warning": null,
@@ -4662,6 +4696,23 @@
           "local_path": "data/raw/tcego/2026/12/tcego-dec-229-2026-12-17.pdf",
           "bytes": 766899,
           "sha256": "ba1c37c2b0e90729212174de56785d257de508031f1165d12aa3af7b6b6db5de",
+          "last_modified": null,
+          "download_status": "download_success",
+          "validation_status": "valid_pdf",
+          "error": null
+        },
+        {
+          "id": "tcego:031102142842161",
+          "source_edition_id": "031102142842161",
+          "edition_number": "230",
+          "date": "2026-12-18",
+          "supplement": false,
+          "pages": null,
+          "official_url": "https://dec.tce.go.gov.br/ConsultaDiario/CarregaDocumento?documento=031102142842161",
+          "file_url": "https://dec.tce.go.gov.br/ConsultaDiario/CarregaDocumento?documento=031102142842161",
+          "local_path": "data/raw/tcego/2026/12/tcego-dec-230-2026-12-18.pdf",
+          "bytes": 555595,
+          "sha256": "6486f9285347f5ff3cd0e736021ab5ca5480a45fbc5c64389dfdbfe78fc5da2a",
           "last_modified": null,
           "download_status": "download_success",
           "validation_status": "valid_pdf",
